@@ -18,10 +18,7 @@ Perform the following configuration steps in raspi-config:
 	N3 Network interface names - Enable/Disable predictable network interface names
 		- Would you like to enable predictable network interface names?
 		- Choose <Yes>
-```
-*** Note: you MUST enable Predictable Network Interface Names. If you don't, the network interface names may change depending on the order in which they are detected during boot, and their names may change when they are moved to non-root network namespaces. This will cause the Network Performance Monitor system to fail.
 
-```
 3 Boot Options
 	B1 Desktop / CLI
 		Choose B1 Console
@@ -48,6 +45,8 @@ Perform the following configuration steps in raspi-config:
 
 Select 'Finish' to complete the configuration process, and reboot the Pi
 ```
+
+*** Note: you <i>must</i> enable Predictable Network Interface Names. If you don't, the network interface names may change depending on the order in which they are detected during boot, and their names may change when they are moved to non-root network namespaces. This will cause the Network Performance Monitor system to fail. Enabling Predictable Interface Names ensures that the interface names will remain consistent across reboots and across network namespaces.
 
 After rebooting, update Raspbian:
 ```
