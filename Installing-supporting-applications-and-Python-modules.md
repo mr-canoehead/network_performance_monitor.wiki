@@ -8,7 +8,7 @@ Install bridge-utils, it is used for creating the bandwidth monitoring bridge:
 
 Install the required Python modules:
 
-`sudo apt install -y python-daemon python-numpy python-matplotlib`
+`sudo apt install -y python-posix-ipc python-daemon python-numpy python-matplotlib`
 
 Install the performance testing tools:
 
