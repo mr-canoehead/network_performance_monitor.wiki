@@ -1,0 +1,61 @@
+Download the Raspbian Buster Lite image:
+https://www.raspberrypi.org/downloads/raspbian/
+
+Prepare the SD card by using your preferred tool to write the .img file to the card.
+
+After inserting the SD card in the Raspberry Pi, apply power and boot to the console. The login name is 'pi' and the default password is 'raspberry'
+
+Run the Raspbian configuration tool:
+
+`sudo raspi-config`
+
+Perform the following configuration steps in raspi-config:
+
+```
+1 Change User Password
+2 Network Options
+	N1 Hostname (optional)
+	N3 Network interface names - Enable/Disable predictable network interface names
+		- Would you like to enable predictable network interface names?
+		- Choose <Yes>
+```
+*** Note: you MUST enable Predictable Network Interface Names. If you don't, the network interface names may change depending on the order in which they are detected during boot, and their names may change when they are moved to non-root network namespaces. This will cause the Network Performance Monitor system to fail.
+
+```
+3 Boot Options
+	B1 Desktop / CLI
+		Choose B1 Console
+
+4 Localisation Options
+	I1 Change Locale
+		- I choose en_US.UTF-8 UTF-8, choose the locale that is appropriate for your region.
+	I2 Change Timezone
+	I3 Change Keyboard Layout
+	I4 Change Wi-Fi Country
+		(Not strictly necessary since we're not configuring the Pi as an access point, but it does get rid of the 'rfkill' messages)
+
+5 Interfacing Options
+	P2 SSH Enable/Disable remote command line access to your Pi using SSH
+		- Would you like the SSH server to be enabled?
+		- Choose <Yes>
+
+7 Advanced Options
+	A1 Expand Filesystem
+	A3 Memory Split
+		- I choose 64 MB because I configure the HDMI monitor in portrait mode
+		  (portrait mode requires more memory than landscape mode). If you aren't
+		  changing the display rotation you can choose the lowest setting - 16 MB
+
+Select 'Finish' to complete the configuration process, and reboot the Pi
+```
+
+After rebooting, update Raspbian:
+```
+sudo apt update
+sudo apt upgrade
+```
+
+
+
+
+
