@@ -14,11 +14,15 @@ Install the performance testing tools:
 
 `sudo apt install -y iperf3 speedtest-cli dnsutils`
 
+Install LaTeX extensions:
+
+`sudo apt install texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended`
+
 Install the LaTeX compiler:
 
 `sudo apt install -y rubber`
 
-Install LaTeX extensions:
-sudo apt install texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+
+
 
 
