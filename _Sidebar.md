@@ -2,6 +2,8 @@
 
 [Initial Raspbian setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspbian-setup)
 
+[Installing supporting applications and Python modules](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-supporting-applications-and-Python-modules)
+
 [Identifying network interfaces...](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
 
 [Configuring network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
