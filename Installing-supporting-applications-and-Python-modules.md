@@ -14,6 +14,8 @@ Install the performance testing tools:
 
 `sudo apt install -y iperf3 speedtest-cli dnsutils`
 
+Install the LaTeX compiler:
 
+`sudo apt install -y rubber`
 
 
