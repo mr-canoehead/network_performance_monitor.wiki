@@ -19,7 +19,11 @@ This schedule does the following:
 - tests Internet connectivity by pinging Google's nameserver once per minute
 - prunes the database at 15 minutes past midnight daily. Database rows older than 7 days are deleted, and the database is compacted to recover freed space
 
+The crontab changes take effect the moment you save it, you do not need to reboot to start the tests.
+
 ### Warning
-Internet speed tests consume data. The more frequently you run them, the more data will be consumed on a daily basis. On my system with a slow Internet connection (25-30Mbps down, 2-3Mbps up) each tests consumes about 40MB of data. If you have a data cap on your Internet service, be aware that these tests can add up over time. You can reduce data consumption by reducing the frequency of speedtests to once per hour, or once every two hours, or just a few times per day.
+Internet speed tests consume data. The more frequently you run them, the more data will be consumed on a daily basis. On my system with a slow Internet connection (25-30Mbps down, 2-3Mbps up) each tests consumes about 40MB of data. Faster Internet connections will consume more data. If you have a data cap on your Internet service, be aware that these tests can add up over time. You can reduce data consumption by reducing the frequency of speedtests to once per hour, or once every two hours, or just a few times per day.
+You are responsible for managing applications that consume Internet data on your network. The author accepts no liability for any data overage charges you may incur as a result of running this system for an extended period.
+
 
 
