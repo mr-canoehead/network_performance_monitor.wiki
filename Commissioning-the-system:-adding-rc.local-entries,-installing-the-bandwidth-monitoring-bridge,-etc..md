@@ -52,7 +52,7 @@ Execute the following query:
 
 This counts the number of rows in the bandwidth table. Wait a few moments and run the query again; it should increment once per second.
 
-
+To exit the SQLite session, press the keys <Ctrl>+<d>
 
 
 
