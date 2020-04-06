@@ -1,6 +1,6 @@
-On a Raspberry Pi it is critical to use external storage for the SQLite3 database. The system performs tens of thousands of database write operations per day. If the database is stored on the SD card it will reduce the lifespan of the card; SD cards are not designed to support so many write operations on a system that will be running 24/7. I use a 64GB USB 3 flash drive. To set up a USB flash drive for this project, follow these steps:
+On a Raspberry Pi it is critical to use external storage for the SQLite3 database. The Network Performance Monitor performs tens of thousands of database write operations per day. If the database is stored on the SD card it will reduce the lifespan of the card; SD cards are not designed to support so many write operations on a system that will be running 24/7. I use a 64GB USB 3 flash drive. To set up a USB flash drive for this project, follow these steps:
 
-First, format the USB flash drive with an ext4 filesystem.
+First, format the USB flash drive with an ext4 filesystem. I use GParted on my laptop for this task.
 
 Now we will configure the system to automatically mount the USB flash drive at boot time.
 
