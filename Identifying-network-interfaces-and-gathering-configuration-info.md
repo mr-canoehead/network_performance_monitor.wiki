@@ -46,7 +46,7 @@ And finally, I plug in the D-Link dual band adapter that I’ll use as the 5 GHz
 
 Now, have a set of static IPv4 addresses for your subnet ready; these will be assigned to the non-bridge interfaces. Make sure that these IP addresses are not already in use, and that they won’t be assigned to other devices by your router via DHCP. Add these to the table, along with aliases (‘friendly names’) for the non-bridge interfaces. The aliases will be used on the daily report, making it easier to interpret.
 
-The system will create network namespaces with the name `ns_<interface_name>` for each non-bridge interface, so for example the network interface `wlan0` will be assigned to the network namespace `ns_wlan0`. Add these names to the table.
+The system will create network namespaces with the name `ns_<interface_name>` for each non-bridge interface, so for example the network interface `wlan0` will be assigned to the network namespace `ns_wlan0`. Add these names to the table. Note: the bandwidth monitoring interfaces will not have IP addresses or aliases, and they are always assigned to the `bwmonitor` network namespace.
 
 Here is my completed table at the end of this procedure:
 |Interface Name|Description|Purpose|IPv4 Address|Alias|Network Namespace|
@@ -57,4 +57,3 @@ Here is my completed table at the end of this procedure:
 |enxd03745448f0c|TP-Link Ethernet|Bandwidth monitoring bridge<p>(ISP Modem LAN port)|n/a|n/a|bwmonitor|
 |enxd0374550b94b|TP-Link Ethernet|Bandwidth monitoring bridge<p>(Router WAN port)|n/a|n/a|bwmonitor|
 
-Note that the bandwidth monitoring interfaces will not have IP addresses or aliases, and that they are always assigned to the `bwmonitor` network namespace.
