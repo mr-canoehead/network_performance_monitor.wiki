@@ -44,7 +44,7 @@ And finally, I plug in the D-Link dual band adapter that I’ll use as the 5 GHz
 
 `wlxf48ceb9b7044`
 
-Now, have a set of static IPv4 addresses for your subnet ready; these will be assigned to the non-bridge interfaces. Make sure that these IP addresses are not already in use, and that they won’t be assigned to other devices by your router via DHCP. Add these to the table, along with aliases (‘friendly names’) for the non-bridge interfaces. The aliases will be used on the daily report to make it easier to interpret.
+Now, have a set of static IPv4 addresses for your subnet ready; these will be assigned to the non-bridge interfaces. Make sure that these IP addresses are not already in use, and that they won’t be assigned to other devices by your router via DHCP. Add these to the table, along with aliases (‘friendly names’) for the non-bridge interfaces. The aliases will be used on the daily report, making it easier to interpret.
 
 The system will create network namespaces with the name `ns_<interface_name>` for each non-bridge interface, so for example the network interface `wlan0` will be assigned to the network namespace `ns_wlan0`. Add these names to the table.
 
