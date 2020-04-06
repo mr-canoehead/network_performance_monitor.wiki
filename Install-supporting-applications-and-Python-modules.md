@@ -6,21 +6,14 @@ Install bridge-utils, it is used for creating the bandwidth monitoring bridge:
 
 `sudo apt install -y bridge-utils`
 
-Install the Python daemon module:
+Install the required Python modules:
 
-`sudo apt install -y python-daemon`
+`sudo apt install -y python-daemon python-numpy python-matplotlib`
 
-Install the iperf3 network speed testing tool:
+Install the performance testing tools:
 
-`sudo apt install -y iperf3`
+`sudo apt install -y iperf3 speedtest-cli dnsutils`
 
-Install the speedtest-cli application, it is used to perform Internet speed tests:
-
-`sudo apt install -y speedtest-cli`
-
-Install the dnsutils package, it provides the 'dig' command used to test domain name lookups:
-
-`sudo apt install -y dnsutils`
 
 
 
