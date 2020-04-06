@@ -1,0 +1,6 @@
+The Network Performance Monitor project makes use of Network Namespaces, a lightweight resource isolation mechanism provided by the Linux kernel. Not all Dual band WiFi adapters support this feature, and finding one that does support it seems to be difficult; this specific information is hard to find online. To assist with selecting a Dual band WiFi network adapter for use with the Network Performance Monitor project the following table lists network adapters that are known to support (or NOT support) Network Namespaces. The table also lists support for Monitor mode, a feature that is useful for other applications such as Kismet. The best 'bang for your buck' is to purchase a WiFi network adapter that supports both Network Namespaces and Monitor mode. 
+
+
+|<sup>Manufacturer|<sup>Model|<sup>Type|<sup>Revision|<sup>Linux Kernel<br>Support|<sup>Network Namespace<br>Support|<sup>Monitor Mode<br>Support|<sup>Comment|
+|-|-|-|-|:--:|:-:|:-:|-|
+|<sup>D-Link|<sup>DWA-182|<sup>USB 3|<sup>H/W:D1 F/W:4.02|<sup>No|<sup>No|<sup>No|<sup>Avoid|
