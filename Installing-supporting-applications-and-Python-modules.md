@@ -18,4 +18,7 @@ Install the LaTeX compiler:
 
 `sudo apt install -y rubber`
 
+Install LaTeX extensions:
+sudo apt install texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended
+
 
