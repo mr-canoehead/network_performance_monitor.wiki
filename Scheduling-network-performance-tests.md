@@ -1,4 +1,4 @@
-### Adding cron job entries
+### Adding cron job entries for network performance tests
 The various performance tests (iperf3, speedtest-cli, etc.) are scheduled via jobs in the 'pi' user's crontab.
 
 Logged in as the 'pi' user, edit the crontab:
@@ -13,5 +13,13 @@ Add job schedules as follows:
 * * * * * sleep 45 > /dev/null; python /opt/netperf/test_network.py internet_ping > /dev/null
 15 0 * * * python /opt/netperf/prune_db.py > /dev/null
 ```
+This schedule does the following:
+- runs speedtest-cli to test Internet speed twice per hour, at 5 and 35 minutes past the hour
+- runs local network performance tests (iperf3, name resolution) every 10 minutes
+- tests Internet connectivity by pinging Google's nameserver once per minute
+- prunes the database at 15 minutes past midnight daily. Database rows older than 7 days are deleted, and the database is compacted to recover freed space
+
+### Warning
+Internet speed tests consume data. The more frequently you run them, the more data will be consumed on a daily basis. On my system with a slow Internet connection (25-30Mbps down, 2-3Mbps up) each tests consumes about 40MB of data. If you have a data cap on your Internet service, be aware that these tests can add up over time. You can reduce data consumption by reducing the frequency of speedtests to once per hour, or once every two hours, or just a few times per day.
 
 
