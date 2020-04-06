@@ -8,3 +8,7 @@
 
 [Preparing a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
 
+[Commissioning the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commissioning-the-system:-adding-rc.local-entries,-installing-the-bandwidth-monitoring-bridge,-etc.)
+
+[Scheduling performance tests](https://github.com/mr-canoehead/network_performance_monitor/wiki/Scheduling-network-performance-tests)
+
