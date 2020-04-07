@@ -1,8 +1,16 @@
-Download the Raspbian Buster Lite image:
+## Download and install Raspbian
+
+The project has been tested with <b>Raspbian Buster Lite 2020-02-13</b>. Download the official Raspbian Buster Lite image:
 https://www.raspberrypi.org/downloads/raspbian/
 
-Prepare the SD card by using your preferred tool to write the .img file to the card.
+Note: <b>do not use the Desktop version of Raspbian</b>; it has many 'tweaks' that may make it incompatible with this project. Since this project is intended to be run 'headless', a desktop environment is not needed.
 
+### Prepare the SD card
+Prepare the SD card by using your preferred tool to write the .img file to the card. I use the 'dd' command to accomplish this task, for example:
+
+`sudo dd bs=4M if=2020-02-13-raspbian-buster-lite.img of=/dev/mmcblk0 status=progress`
+
+## Initial setup
 After inserting the SD card in the Raspberry Pi, apply power and boot to the console. The login name is 'pi' and the default password is 'raspberry'
 
 Run the Raspbian configuration tool:
@@ -25,11 +33,11 @@ Perform the following configuration steps in raspi-config:
 
 4 Localisation Options
 	I1 Change Locale
-		- I choose en_US.UTF-8 UTF-8, choose the locale that is appropriate for your region.
+		- I choose en_US.UTF-8 UTF-8
 	I2 Change Timezone
 	I3 Change Keyboard Layout
 	I4 Change Wi-Fi Country
-		(Not strictly necessary since we're not configuring the Pi as an access point, but it does get rid of the 'rfkill' messages)
+		(Not strictly necessary since we're not configuring the Pi as an access point, but it does get rid of the 'rfkill' warning)
 
 5 Interfacing Options
 	P2 SSH Enable/Disable remote command line access to your Pi using SSH
@@ -46,7 +54,7 @@ Perform the following configuration steps in raspi-config:
 Select 'Finish' to complete the configuration process, and reboot the Pi
 ```
 
-*** Note: you <i>must</i> enable Predictable Network Interface Names. If you don't, the network interface names may change depending on the order in which they are detected during boot, and their names may change when they are moved to non-root network namespaces. This will cause the Network Performance Monitor system to fail. Enabling Predictable Interface Names ensures that the interface names will remain consistent across reboots and across network namespaces.
+*** <b>Note: you <i>must</i> enable Predictable Network Interface Names</b>. If you don't, the network interface names may change depending on the order in which they are detected during boot, and their names may change when they are moved to non-root network namespaces. This will cause the Network Performance Monitor system to fail. Enabling Predictable Interface Names ensures that the interface names remain consistent across reboots and across network namespaces.
 
 After rebooting, update Raspbian:
 ```
