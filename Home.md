@@ -2,7 +2,7 @@
 
 ### A message for the project team:
 
-It is always hard to gauge the level of detail that should be included in installation guides for systems such as this one. Too much detail becomes tedious for advanced users with broad skill sets. Too little detail is frustrating for users who are just getting started with Linux and networking.
+It is always hard to gauge the level of detail that should be included in installation guides for systems such as this one. Too much detail will be tedious for advanced users with broad skill sets. Too little will be frustrating for users who are just getting started with Linux and networking.
 
 My goal is to try and strike a balance; encouraging novice Linux users to 'push the envelope' a bit and learn from the installation experience, while at the same time not annoying advanced users who just want to get on with it.
 
