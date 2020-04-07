@@ -14,3 +14,4 @@
 
 [Scheduling performance tests](https://github.com/mr-canoehead/network_performance_monitor/wiki/Scheduling-network-performance-tests)
 
+[Generating daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
