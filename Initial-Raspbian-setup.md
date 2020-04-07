@@ -61,7 +61,9 @@ After rebooting, update Raspbian:
 sudo apt update
 sudo apt upgrade
 ```
+<hr>
 
+[Proceed to the next step: Preparing a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
 
 
 
