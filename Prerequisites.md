@@ -21,7 +21,9 @@ The project team is working on building a list of adapters that do support Netwo
 ## Operating System
 The project has been designed, built, and tested using Raspbian (the Raspberry Pi port of Debian). While it is likely possible to run this project on other Debian-derived operating systems, currently the only supported OS is Raspbian.
 
+<hr>
 
+[Proceed to the next step: Initial Raspbian setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspbian-setup)
 
 
 
