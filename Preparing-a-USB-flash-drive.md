@@ -49,5 +49,5 @@ Change ownership of the directory to the 'pi' user; this will allow the database
 
 <hr>
 
-[Proceed to the next step: Identifying network interfaces etc.](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
+[Proceed to the next step: Identifying network interfaces etc.](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-the-Network-Performance-Monitor-project-files)
 
