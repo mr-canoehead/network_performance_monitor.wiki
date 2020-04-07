@@ -9,3 +9,7 @@ The script will prompt you to select SSIDs and to enter passphrases for your wir
 `/opt/netperf/config/interfaces.json`
 
 This configuration file is used by the interface configuration script that runs at boot time.
+
+<hr>
+
+[Proceed to the next step: Commissioning the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
