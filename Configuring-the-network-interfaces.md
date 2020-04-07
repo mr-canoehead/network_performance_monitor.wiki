@@ -12,4 +12,4 @@ This configuration file is used by the interface configuration script that runs 
 
 <hr>
 
-[Proceed to the next step: Commissioning the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
+[Proceed to the next step: Commissioning the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commissioning-the-system:-adding-rc.local-entries,-installing-the-bandwidth-monitoring-bridge,-etc.)
