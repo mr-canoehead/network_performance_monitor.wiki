@@ -3,7 +3,7 @@ The report generation script is intended to be scheduled via a cron job that run
 `/mnt/usb_storage/netperf/<client_id>/reports`
 
 where <client_id> is an id derived from the CPU serial number of the computer the system is running on (leading zeros are stripped). The name of the report will be in the form:
-<client_id>_<reporting_day>.pdf
+<client_id>_<reporting_date>.pdf
 
 To schedule report generation add a cron job; as the 'pi' user run the following command:
 
