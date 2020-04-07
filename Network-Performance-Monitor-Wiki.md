@@ -1,5 +1,3 @@
-## Welcome to the Network Performance Monitor Wiki!
-
 ### A message for the project team:
 
 It is always difficult to gauge the level of detail that should be included in installation guides for systems such as this one. Too much detail will be tedious for advanced users with broad skill sets. Too little will be frustrating for users who are just getting started with Linux and networking.
