@@ -24,6 +24,10 @@ Install the LaTeX compiler:
 
 `sudo apt install -y rubber`
 
+Install `git`, it will be used to retrieve the project files
+
+`sudo apt install -y git`
+
 <hr>
 
 [Proceed to the next step: Installing the Network Performance Monitor project files](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-the-Network-Performance-Monitor-project-files)
