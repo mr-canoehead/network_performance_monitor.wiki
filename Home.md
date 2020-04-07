@@ -1,1 +1,1 @@
-Welcome to the network_performance_monitor wiki!
+Welcome to the Network Performance Monitor Wiki!
