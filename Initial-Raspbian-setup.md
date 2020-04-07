@@ -6,9 +6,11 @@ https://www.raspberrypi.org/downloads/raspbian/
 Note: <b>do not use the Desktop version of Raspbian</b>; it has many 'tweaks' that may make it incompatible with this project. Since this project is intended to be run 'headless', a desktop environment is not needed.
 
 ### Prepare the SD card
-Prepare the SD card by using your preferred tool to write the .img file to the card. I use the 'dd' command to accomplish this task, for example:
+Prepare the SD card by using your preferred tool to write the .img file to the card. I use the `dd` utility to accomplish this task, for example:
 
 `sudo dd bs=4M if=2020-02-13-raspbian-buster-lite.img of=/dev/mmcblk0 status=progress`
+
+Note: exercise extreme caution if you use `dd`, people call it 'disk-destroyer' with good reason! If you give it the wrong target, it will happily overwrite data on whatever device you accidentally tell it to.
 
 ## Initial setup
 After inserting the SD card in the Raspberry Pi, apply power and boot to the console. The login name is 'pi' and the default password is 'raspberry'
