@@ -57,3 +57,6 @@ Here is my completed table at the end of this procedure:
 |enxd03745448f0c|TP-Link Ethernet|Bandwidth monitoring bridge<p>(ISP Modem LAN port)|n/a|n/a|bwmonitor|
 |enxd0374550b94b|TP-Link Ethernet|Bandwidth monitoring bridge<p>(Router WAN port)|n/a|n/a|bwmonitor|
 
+<hr>
+
+[Proceed to the next step: Configuring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
