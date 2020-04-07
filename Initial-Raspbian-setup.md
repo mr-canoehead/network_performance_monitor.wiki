@@ -10,7 +10,7 @@ Prepare the SD card by using your preferred tool to write the .img file to the c
 
 `sudo dd bs=4M if=2020-02-13-raspbian-buster-lite.img of=/dev/mmcblk0 status=progress`
 
-Note: exercise extreme caution if you use `dd`, people call it 'disk-destroyer' with good reason! If you give it the wrong target, it will happily overwrite data on whatever device you accidentally tell it to.
+Note: exercise extreme caution if you use `dd`; people call it 'disk-destroyer' with good reason! If you give it the wrong target, it will happily overwrite data on whatever device you accidentally tell it to.
 
 ## Initial setup
 After inserting the SD card in the Raspberry Pi, apply power and boot to the console. The login name is 'pi' and the default password is 'raspberry'
