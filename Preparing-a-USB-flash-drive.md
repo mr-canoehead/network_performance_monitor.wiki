@@ -11,11 +11,12 @@ Do not use NTFS or FAT formats, as these will cause issues with file permissions
 
 Now we will configure Raspbian to automatically mount the USB flash drive at boot time.
 
-Find the UUID of the flash drive. In my case, the device name of the USB flash drive is ‘/dev/sda’:
+Find the UUID of the flash drive. In my case, the device name of the USB flash drive is `/dev/sda`:
 
 `sudo blkid /dev/sda | awk -F'"' '{print $2}'`
 
 Example output:
+
 `89cdb8e4-6539-45ff-aee3-f3a5a23e55e2`
 
 Create a mount point for the drive:
