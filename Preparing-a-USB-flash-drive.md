@@ -1,8 +1,15 @@
-On a Raspberry Pi it is critical to use external storage for the SQLite3 database. The Network Performance Monitor performs tens of thousands of database write operations per day. If the database is stored on the SD card it will reduce the lifespan of the card; SD cards are not designed to support so many write operations on a system that will be running 24/7. I use a 64GB USB 3 flash drive. To set up a USB flash drive for this project, follow these steps:
+On a Raspberry Pi it is critical to use external storage for the SQLite3 database. The Network Performance Monitor performs tens of thousands of database write operations per day. If the database is stored on the SD card it will reduce the lifespan of the card; SD cards are not designed to support so many write operations on a system that will be running 24/7. I use a 64GB USB 3 flash drive.
 
-First, format the USB flash drive with an ext4 filesystem. I use GParted on my laptop for this task.
+To set up a USB flash drive for this project, follow these steps:
 
-Now we will configure the system to automatically mount the USB flash drive at boot time.
+### Format the USB flash drive
+Format the flash drive with an <b>ext4 filesystem</b>. I use `GParted` on my laptop for this task.
+
+Do not use NTFS or FAT formats, as these will cause issues with file permissions later in the installation process.
+
+### Configure auto-mounting
+
+Now we will configure Raspbian to automatically mount the USB flash drive at boot time.
 
 Find the UUID of the flash drive. In my case, the device name of the USB flash drive is ‘/dev/sda’:
 
@@ -11,11 +18,11 @@ Find the UUID of the flash drive. In my case, the device name of the USB flash d
 Example output:
 `89cdb8e4-6539-45ff-aee3-f3a5a23e55e2`
 
-Create a mount point for the drive, e.g.:
+Create a mount point for the drive:
 
 `sudo mkdir /mnt/usb_storage`
 
-Add an fstab entry so that the drive mounts automatically on boot:
+Add an `fstab` entry so that the drive mounts automatically on boot:
 
 `sudo nano /etc/fstab`
 
@@ -27,7 +34,9 @@ You can mount the drive immediately by using the following command:
 
 `sudo mount -a`
 
-The USB flash drive will be automatically mounted at boot time, but only if it is connected to the Pi during the boot sequence. I suggest that you leave the USB flash drive permanently connected to the Raspberry Pi.
+The USB flash drive will be automatically mounted at boot time, but only if it is connected to the RPi during the boot sequence. I suggest that you leave the USB flash drive permanently connected to the RPi.
+
+### Create a directory for application data
 
 Create the directory for database and report storage:
 
