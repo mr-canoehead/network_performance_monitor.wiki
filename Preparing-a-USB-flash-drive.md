@@ -46,5 +46,7 @@ Change ownership of the directory to the 'pi' user; this will allow the database
 
 `sudo chown pi:pi /mnt/usb_storage/netperf`
 
+<hr>
 
+[Proceed to the next step: Identifying network interfaces etc.](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
 
