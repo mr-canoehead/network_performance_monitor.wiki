@@ -1,18 +1,14 @@
 Download the project files:
 
-`git clone ...`
+`git clone https://github.com/mr-canoehead/network_performance_monitor.git`
 
-or use the 'Download' on the repo web page
-
-Unzip the project files:
-
-Create application directory
+Create the application directory
 
 `sudo mkdir /opt/netperf`
 
 Copy the project files to /opt/netperf
 
-`sudo cp -r ..... /opt/netperf`
+`sudo cp -R network_performance_monitor/netperf/* /opt/netperf`
 
 <hr>
 
