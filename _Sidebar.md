@@ -1,3 +1,4 @@
+[Recommended equipment](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
 
 [Initial Raspbian setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspbian-setup)
 
