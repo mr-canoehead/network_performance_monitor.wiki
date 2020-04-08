@@ -13,4 +13,4 @@ Chris (mr-canoehead)
 
 <hr>
 
-[Proceed to the first step of the system installation process: Recommended equipment](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
+[<b>Proceed to the first step of the system installation process: Recommended equipment</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
