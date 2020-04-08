@@ -18,7 +18,7 @@ This project makes use of Network Namespaces, a lightweight resource isolation m
 The project team is working on building a list of adapters that do support Network Namespaces, we'll be adding that information to the Wiki. The RPi 4B has an integrated Dual band wireless adapter. I have not tested a RPi 4B with this project since I don't own one yet, but I have been told that the integrated wireless adapter does support Network Namespaces.
 
 ## External storage
-On a Raspberry Pi it is critical to use external storage for the SQLite3 database. The Network Performance Monitor performs tens of thousands of database write operations per day. If the database is stored on the SD card it will reduce the lifespan of the card; SD cards are not designed to support so many write operations on a system that will be running 24/7. I use a 64GB USB 3 flash drive.
+On a Raspberry Pi it is critical to use external storage for the SQLite3 database. The Network Performance Monitor performs tens of thousands of database write operations per day. If the database is stored on the SD card it will reduce the lifespan of the card; SD cards are not designed to support so many write operations on a system that will be running 24/7. I use a 64GB USB 3 flash drive. A USB 3 SSD would be the best solution for external storage.
 
 ## Operating system
 The project has been designed, built, and tested using Raspbian (the Raspberry Pi port of Debian). While it is likely possible to run this project on other Debian-derived operating systems, currently the only supported OS is Raspbian.
