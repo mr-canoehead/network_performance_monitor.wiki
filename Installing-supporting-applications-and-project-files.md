@@ -16,7 +16,7 @@ Copy the project files to `/opt/netperf`:
 
 <hr>
 
-[Proceed to the next step: Identifying network interfaces etc.](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
+[<b>Proceed to the next step: Identifying network interfaces etc.</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
 
 
 
