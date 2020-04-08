@@ -44,4 +44,4 @@ You can also run the `bridge_watcher` script to view rx/tx Mbps values for the E
 
 <hr>
 
-[Proceed to the next step: Scheduling network performance tests](https://github.com/mr-canoehead/network_performance_monitor/wiki/Scheduling-network-performance-tests)
+[<b>Proceed to the next step: Scheduling network performance tests</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Scheduling-network-performance-tests)
