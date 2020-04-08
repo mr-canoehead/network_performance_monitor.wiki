@@ -3,7 +3,7 @@
 The project has been tested with <b>Raspbian Buster Lite 2020-02-13</b>. Download the official Raspbian Buster Lite image:
 https://www.raspberrypi.org/downloads/raspbian/
 
-Note: <b>do not use the Desktop version of Raspbian</b>; it has many 'tweaks' that may make it incompatible with this project. Since this project is intended to be run 'headless', a desktop environment is not needed.
+<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="5%"><b> Note: do not use the Desktop version of Raspbian</b>; it has many 'tweaks' that may make it incompatible with this project. Since this project is intended to be run 'headless', a desktop environment is not needed.
 
 ### Prepare the SD card
 Prepare the SD card by using your preferred tool to write the .img file to the card. I use the `dd` utility to accomplish this task, for example:
