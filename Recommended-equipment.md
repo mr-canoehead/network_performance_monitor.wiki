@@ -1,4 +1,3 @@
-## Hardware
 ### System server
 I highly recommend using a Raspberry Pi 4B for this project. The RPi 4B has high speed USB 3 ports, and it does not have the design issues that limit the speed of network interfaces as with the RPi 3B+.
 
