@@ -57,6 +57,8 @@ Here is my completed table at the end of this procedure:
 |enxd03745448f0c|TP-Link Ethernet|Bandwidth monitoring bridge<p>(ISP Modem LAN port)|n/a|n/a|bwmonitor|
 |enxd0374550b94b|TP-Link Ethernet|Bandwidth monitoring bridge<p>(Router WAN port)|n/a|n/a|bwmonitor|
 
+<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="5%"><b> Note: The IP addresses shown in this table are provided as an example. The addresses you assign to your network interfaces and the address of the default gateway must match your network.
+
 <hr>
 
 [Proceed to the next step: Configuring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
