@@ -1,4 +1,3 @@
-[Prerequisites](https://github.com/mr-canoehead/network_performance_monitor/wiki/Prerequisites)
 
 [Initial Raspbian setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspbian-setup)
 
