@@ -58,6 +58,9 @@ Select 'Finish' to complete the configuration process, and reboot the Pi
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="5%">
 <b>Note: you <i>must</i> enable Predictable Network Interface Names</b>. If you don't, the network interface names may change depending on the order in which they are detected during boot, and their names may change when they are moved to non-root network namespaces. This will cause the Network Performance Monitor system to fail. Enabling Predictable Interface Names ensures that the interface names remain consistent across reboots and across network namespaces.
 
+<br>
+<br>
+
 After rebooting, update Raspbian:
 ```
 sudo apt update
@@ -65,7 +68,7 @@ sudo apt upgrade
 ```
 <hr>
 
-[Proceed to the next step: Preparing a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
+[<b>Proceed to the next step: Preparing a USB flash drive</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
 
 
 
