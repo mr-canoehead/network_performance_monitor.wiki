@@ -49,5 +49,5 @@ Change ownership of the directory to the 'pi' user; this will allow the database
 
 <hr>
 
-[Proceed to the next step: Installing supporting applications and Python modules](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-supporting-applications-and-Python-modules)
+[Proceed to the next step: Installing supporting applications and project files](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-supporting-applications-and-project-files)
 
