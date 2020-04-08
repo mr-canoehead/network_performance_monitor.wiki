@@ -10,7 +10,7 @@ Run the package installer script; it will install the required applications and 
 
 `sudo network_performance_monitor/install_packages.sh`
 
-Copy the project files to /opt/netperf:
+Copy the project files to `/opt/netperf`:
 
 `sudo cp -R network_performance_monitor/netperf /opt/netperf`
 
