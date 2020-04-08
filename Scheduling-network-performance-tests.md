@@ -32,5 +32,5 @@ Give the system a couple of hours to collect some data before generating your fi
 
 <hr>
 
-[Proceed to the next step: Generating daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
+[<b>Proceed to the next step: Generating daily reports</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
 
