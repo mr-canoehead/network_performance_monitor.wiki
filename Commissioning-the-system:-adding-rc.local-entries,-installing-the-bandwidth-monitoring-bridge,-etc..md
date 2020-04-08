@@ -38,6 +38,10 @@ Since the interface configuration script starts the bandwidth monitor daemon, ba
 
 Wait a few seconds, then run the script again; the row count of the bandwidth table should increment about once per second.
 
+You can also run the `bridge_watcher` script to view rx/tx Mbps values for the Ethernet bridge:
+
+`/opt/netperf/bridge_watcher.sh`
+
 <hr>
 
 [Proceed to the next step: Scheduling network performance tests](https://github.com/mr-canoehead/network_performance_monitor/wiki/Scheduling-network-performance-tests)
