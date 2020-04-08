@@ -13,4 +13,4 @@ Chris (mr-canoehead)
 
 <hr>
 
-[Proceed to the first step of the system installation process: Prerequisites](https://github.com/mr-canoehead/network_performance_monitor/wiki/Prerequisites)
+[Proceed to the first step of the system installation process: Recommended equipment](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
