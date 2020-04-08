@@ -4,9 +4,7 @@
 
 [Preparing a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
 
-[Installing supporting applications and Python modules](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-supporting-applications-and-Python-modules)
-
-[Installing the Network Performance Monitor project files](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-the-Network-Performance-Monitor-project-files)
+[Installing supporting applications and project files](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-supporting-applications-and-project-files)
 
 [Identifying network interfaces...](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
 
