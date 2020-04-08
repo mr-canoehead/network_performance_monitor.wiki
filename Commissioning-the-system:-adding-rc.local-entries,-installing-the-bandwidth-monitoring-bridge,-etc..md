@@ -32,29 +32,11 @@ You can now `ssh` to the Pi using one of the configured IP addresses.
 
 ### Verifying database activity
 
-Since the interface configuration script starts the bandwidth monitor daemon, bandwidth readings should now be flowing into the database. To confirm this, we can perform a simple query using `sqlite3`:
+Since the interface configuration script starts the bandwidth monitor daemon, bandwidth readings should now be flowing into the database. To confirm this, run the following script; it lists table names and row counts:
 
-Note that the <client_id> value varies from one system to the next (it is based on the serial number of the Pi). Change <client_id> to match your system.
+`/opt/netperf/db_rowcounts.sh'
 
-`sqlite3 /mnt/usb_storage/netperf/<client_id>/database/<client_id>.db`
-
-On my test system the command looks like this:
-
-`sqlite3 /mnt/usb_storage/netperf/f216f253/database/f216f253.db`
-
-You should now see a SQLite prompt:
-```
-SQLite version 3.27.2 2019-02-25 16:06:06
-Enter ".help" for usage hints.
-sqlite>
-```
-Execute the following query:
-
-`select count(*) from bandwidth;`
-
-This counts the number of rows in the bandwidth table. Wait a few moments and run the query again; it should increment once per second.
-
-To exit the SQLite session, press the keys `<Ctrl>+<d>`
+Wait a few seconds, then run the script again; the row count of the bandwidth table should increment about once per second.
 
 <hr>
 
