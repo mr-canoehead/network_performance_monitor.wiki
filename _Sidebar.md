@@ -1,4 +1,4 @@
-<h3>Installation Guide<h3>
+<b>Installation Guide</b>
 
 [Recommended equipment](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
 
@@ -18,6 +18,6 @@
 
 [Generating daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
 
-### Additional Information
+<b>Additional Information</b>
 
 [Reconfiguring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Reconfiguring-the-network-interfaces)
