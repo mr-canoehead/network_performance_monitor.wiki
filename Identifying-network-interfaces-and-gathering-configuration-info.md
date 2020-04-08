@@ -61,4 +61,4 @@ Here is my completed table at the end of this procedure:
 
 <hr>
 
-[Proceed to the next step: Configuring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
+[<b>Proceed to the next step: Configuring the network interfaces</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
