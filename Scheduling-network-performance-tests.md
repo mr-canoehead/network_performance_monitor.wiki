@@ -26,7 +26,7 @@ Give the system a couple of hours to collect some data before generating your fi
 <div class="boxed">
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="5%"><b> Warning:</b> Internet speed tests consume data. The more frequently you run them, the more data will be consumed on a daily basis. On my system with a slow Internet connection (25-30Mbps down, 2-3Mbps up) each tests consumes about 40MB of data. Faster Internet connections will consume more data. If you have a data cap on your Internet service, be aware that these tests can add up over time. You can reduce data consumption by reducing the frequency of speedtests to once per hour, or once every two hours, or just a few times per day.
 <p>
-<b>You are responsible for managing applications on your network that consume Internet data. The author accepts no liability for any data overage charges you may incur as a result of running this system for an extended period.</b>
+<b>You are responsible for managing applications on your network that consume Internet data. The author assumes no liability for any data overage charges you may incur as a result of running this system for an extended period.</b>
 
 </div>
 
