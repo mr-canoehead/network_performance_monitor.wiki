@@ -4,6 +4,9 @@ I highly recommend using a Raspberry Pi 4B for this project. The RPi 4B has high
 The RPi 4B has only 2 high speed USB 3 ports which is not enough to support the three external network adapters typically used with this project. I recommend that you purchase a high speed USB 3 hub and connect it to one of the USB 3 ports on the Pi. A RPi 4B with a USB 3 hub will provide the fast speeds needed to drive the gigabit Ethernet bridge adapters and an external USB 3 Dual band WiFi adapter.
  
 ### Network adapters
+<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="2%"><i> Note: if you identify USB 3 Ethernet or USB 3 Dual Band WiFi network adapters that work well with this project, please update the project team by submitting an issue with the 'network adapter info' label, and include the make, model number and (if possible) the version number of the adapter. We are building a list of network adapters that would be good choices for this project.</i>
+
+
 While the system could be run with 4 network adapters, I suggest using 5 as with my configuration:
 
 - 2 x Gigabit Ethernet adapters for the Bandwidth Monitor bridge
