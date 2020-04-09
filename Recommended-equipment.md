@@ -14,6 +14,8 @@ While the system could be run with 4 network adapters, I suggest using 5 as with
 - 1 x Wireless network adapter for testing 2.4GHz wireless networks
 - 1 x Dual Band Wireless adapter for testing 5GHz wireless networks
 
+In my case I'm using the integrated Ethernet interface on the RPi 3B+ for the test execution network namespace, and the integrated wireless interface for a 2.4GHz test target.
+
 ### A note about Network Namespaces and Dual Band Wireless adapters
 
 This project makes use of Network Namespaces, a lightweight resource isolation mechanism provided by the Linux kernel. The system creates network namespaces and moves the network adapters into those network namespaces. This achieves the interface isolation required for the project. It seems that many Dual band Wireless network adapters do not support the command used to move the interface out of the root network namespace and into its own network namespace. This means that the Dual band wireless adapter must be left in the root network namespace. This is still a valid configuration for this project, provided that all other interfaces can be moved to their own network namespaces.
