@@ -21,3 +21,5 @@
 <b>Additional Information</b>
 
 [Reconfiguring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Reconfiguring-the-network-interfaces)
+
+[Sample interfaces.json file from a working system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Sample-interfaces.json-file-from-a-working-system)
