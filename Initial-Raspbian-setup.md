@@ -13,7 +13,7 @@ Prepare the SD card by using your preferred tool to write the .img file to the c
 Note: exercise extreme caution if you use `dd`; people call it 'disk-destroyer' with good reason! If you give it the wrong target, it will happily overwrite data on whatever device you accidentally tell it to.
 
 ## Initial setup
-After inserting the SD card in the Raspberry Pi, apply power and boot to the console. The login name is 'pi' and the default password is 'raspberry'
+After inserting the SD card in the Raspberry Pi, apply power and boot to the console. The login name is `pi` and the default password is `raspberry`
 
 Run the Raspbian configuration tool:
 
