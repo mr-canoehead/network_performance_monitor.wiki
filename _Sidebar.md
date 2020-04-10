@@ -1,25 +1,25 @@
 <b>Installation Guide</b>
 
-[Recommended equipment](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
+- [Recommended equipment](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
 
-[Initial Raspbian setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspbian-setup)
+- [Initial Raspbian setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspbian-setup)
 
-[Preparing a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
+- [Preparing a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
 
-[Installing supporting applications and project files](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-supporting-applications-and-project-files)
+- [Installing supporting applications and project files](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-supporting-applications-and-project-files)
 
-[Identifying network interfaces...](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
+- [Identifying network interfaces...](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
 
-[Configuring network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
+- [Configuring network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
 
-[Commissioning the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commissioning-the-system:-adding-rc.local-entries,-installing-the-bandwidth-monitoring-bridge,-etc.)
+- [Commissioning the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commissioning-the-system:-adding-rc.local-entries,-installing-the-bandwidth-monitoring-bridge,-etc.)
 
-[Scheduling performance tests](https://github.com/mr-canoehead/network_performance_monitor/wiki/Scheduling-network-performance-tests)
+- [Scheduling performance tests](https://github.com/mr-canoehead/network_performance_monitor/wiki/Scheduling-network-performance-tests)
 
-[Generating daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
+- [Generating daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
 
 <b>Additional Information</b>
 
-[Reconfiguring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Reconfiguring-the-network-interfaces)
+- [Reconfiguring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Reconfiguring-the-network-interfaces)
 
-[Sample interfaces.json file from a working system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Sample-interfaces.json-file-from-a-working-system)
+- [Sample configuration files from a working system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Sample-configuration-files-from-a-working-system)
