@@ -7,7 +7,7 @@ The RPi 4B has only 2 high speed USB 3 ports which is not enough to support the 
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"><i> Note: if you identify USB 3 Ethernet or USB 3 Dual Band WiFi network adapters that work well with this project, please update the project team by submitting an issue with the 'network adapter info' label, and include the make, model number and (if possible) the version number of the adapter. We are building a list of network adapters that would be good choices for this project.</i>
 
 
-While the system could be run with 4 network adapters, I suggest using 5 as with my configuration:
+While the system could be run with 3 network adapters, I suggest using 5 as with my configuration:
 
 - 2 x Gigabit Ethernet adapters for the Bandwidth Monitor bridge
 - 1 x Gigabit Ethernet adapter for the test execution network namespace
