@@ -7,7 +7,7 @@ Add the following lines, right above `exit 0`
 
 ```
 /usr/bin/python /opt/netperf/configure_interfaces.py
-/sbin/runuser -l pi -c 'python /opt/netperf/netperf_db.py'
+/sbin/runuser -l pi -c 'python /opt/netperf/netperf_db.py' &
 ```
 Now reboot the system:
 
