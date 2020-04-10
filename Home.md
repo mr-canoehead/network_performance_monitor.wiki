@@ -10,7 +10,7 @@ If you have a USB 3 network adapter that works well with this project (supports 
 ## Pull requests
 <b>Please avoid surprise pull requests.</b>
 
-Proposed changes should be discussed with the repository owner prior to starting your coding efforts to ensure that the proposed changes do not impact functionality or usability of the system. You can initiate a conversation by submitting an enhancement issue, or by emailing the repository owner.
+I welcome contributions to the project, that's how open source projects like this one improve over time. However, your proposed changes should be discussed prior to starting your coding efforts to ensure that they do not impact functionality or usability of the system. You can initiate a conversation by submitting an enhancement issue, or by emailing the repository owner.
 
 <hr>
 
