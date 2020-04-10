@@ -1,3 +1,6 @@
+The following are configuration files from my system. The SSIDs and passwords have been changed of course.
+
+## Interface configuration file
 Here is the interface configuration file from my system, the file name is:
 
 `/opt/netperf/config/interfaces.json`
@@ -42,3 +45,35 @@ The file contents are:
         }
 }
 ```
+## wpa_supplicant files for wireless network interfaces
+
+### 2.4GHz network adapter:
+
+`/etc/wpa_supplicant/wlan0.conf`
+
+#### File contents:
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant
+update_config=1
+
+network={
+        ssid="MY_2.4GHZ_WIFI"
+        psk="supersecretpwd"
+}
+```
+### Dual band wireless adapter
+
+`/etc/wpa_supplicant/wlxf48ceb9b7044.conf`
+
+#### File contents:
+
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant
+update_config=1
+
+network={
+        ssid="MY_5GHZ_WIFI"
+        psk="supersecretpwd"
+}
+```
+
