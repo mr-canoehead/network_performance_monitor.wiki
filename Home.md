@@ -1,15 +1,16 @@
-## Welcome to the Network Performance Monitor Wiki!
-### A message for the project team:
+## Welcome to the Network Performance Monitor Wiki
 
-It is always difficult to gauge the level of detail that should be included in installation guides for systems such as this one. Too much detail will be tedious for advanced users with broad skill sets. Too little will be frustrating for users who are just getting started with Linux and networking.
+This project is intended for use by people who have at least a basic knowledge of Linux and networking. Familiarity with these subjects will increase the likelihood that you will be able to implement and use the system successfully. Please follow the installation instructions carefully, as missing a critical step may cause the system to not function properly.
 
-My goal is to try and strike a balance; encouraging novice Linux users to 'push the envelope' a bit and learn from the installation experience, while at the same time not annoying advanced users who just want to get on with it.
+## Submitting issues
+The issue tracking system is not a support forum; it is intended for notifying the project team of reproducible issues with the setup and operation of the system, or of issues with documentation.
 
-If you encounter parts of the installation procedure that could use more clarification, or could be pared down a bit, please submit an issue with the 'Documentation' label, link to the relevant Wiki page, and provide suggestions for improvement.
+If you have a USB 3 network adapter that works well with this project (supports Network Namespaces), please submit an issue with the <b>network adapter info</b> label and include the make, model, and (if possible) revision number of the adapter. I will add a list of supported network adapters to the Wiki in the near future.
 
-Thanks,
+## Pull requests
+<b>Please avoid surprise pull requests.</b>
 
-Chris (mr-canoehead)
+Proposed changes should be discussed with the repository owner prior to starting your coding efforts to ensure that the proposed changes do not impact functionality or usability of the system. You can initiate a conversation by submitting an enhancement issue, or by emailing the repository owner.
 
 <hr>
 
