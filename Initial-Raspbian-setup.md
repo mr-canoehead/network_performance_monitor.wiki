@@ -39,7 +39,6 @@ Perform the following configuration steps in raspi-config:
 	I2 Change Timezone
 	I3 Change Keyboard Layout
 	I4 Change Wi-Fi Country
-		(Not strictly necessary since we're not configuring the Pi as an access point, but it does get rid of the 'rfkill' warning)
 
 5 Interfacing Options
 	P2 SSH Enable/Disable remote command line access to your Pi using SSH
