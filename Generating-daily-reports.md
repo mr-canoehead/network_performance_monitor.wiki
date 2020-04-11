@@ -2,6 +2,10 @@ The report generation script is intended to be scheduled via a cron job that run
 
 `/mnt/usb_storage/netperf/<client_id>/reports`
 
+On my test system, the directory is:
+
+`/mnt/usb_storage/netperf/f216f253/reports`
+
 where `<client_id>` is an id derived from the CPU serial number of the computer the system is running on (leading zeros are stripped). The name of the report will be in the form:
 
 `<client_id>_<YYYYMMDD>_netperf.pdf`
@@ -33,6 +37,13 @@ e.g.:
 To run a report for the current date, you can use the command line parameter `today` e.g.:
 
 `/opt/netperf/netperf_report.py today`
+
+To make accessing the reports directory a little easier, you can create a symbolic link to it somewhere else in the filesystem, such as in the `pi` user's home directory. For example, on my test system:
+
+```
+mkdir /home/pi/netperf
+ln -s /mnt/usb_storage/netperf/f216f253/reports /home/pi/netperf/reports
+```
 
 A standardized method of distributing the report has not yet been developed, that is left up to the system implementer. One possibility is to upload the report to DropBox via a scheduled cron job. Integration between Python and DropBox is fairly straightforward.
 
