@@ -6,6 +6,10 @@ where `<client_id>` is an id derived from the CPU serial number of the computer 
 
 `<client_id>_<YYYYMMDD>_netperf.pdf`
 
+e.g.:
+
+`f216f253_20200326_netperf.pdf`
+
 To schedule report generation, add a cron job; as the 'pi' user run the following command:
 
 `crontab -e`
@@ -26,7 +30,7 @@ e.g.:
 
 `/opt/netperf/netperf_report.py 2020-04-06`
 
-To run a report for the current date, you can use the command line parameter `today`, e.g.:
+To run a report for the current date, you can use the command line parameter `today` e.g.:
 
 `/opt/netperf/netperf_report.py today`
 
