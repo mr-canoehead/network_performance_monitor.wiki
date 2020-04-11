@@ -36,8 +36,6 @@ To run a report for the current date, you can use the command line parameter `to
 
 A standardized method of distributing the report has not yet been developed, that is left up to the system implementer. One possibility is to upload the report to DropBox via a scheduled cron job. Integration between Python and DropBox is fairly straightforward.
 
-It might be useful to implement a lightweight web server to provide local access to performance data via a web page, this may be considered as an enhancement for a future release of this project.
-
 <hr>
 
 <p align="center">
