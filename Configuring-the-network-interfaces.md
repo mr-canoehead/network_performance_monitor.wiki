@@ -4,7 +4,7 @@ You can now run the script that generates the interface configuration JSON file:
 
 The script will step you through the interface selection and setup process. Use the information from your table to populate the various input boxes when prompted.
 
-The interface setup script will create network namespaces IDs with the name `ns_<interface_name>` for each non-bridge interface, so for example the network interface `wlan0` will be assigned to the network namespace `ns_wlan0`. Interfaces that don't support network namespaces will be left in the root network namespace; the interface setup script will notify you of this. In my case, the external USB 3 Dual band adapter named `wlxf48ceb9b7044` does not, so it is left in the root network namespace.
+The interface setup script will create network namespaces IDs with the name `ns_<interface_name>` for each non-bridge interface, so for example the network interface `wlan0` will be assigned to the network namespace `ns_wlan0`. Interfaces that don't support network namespaces will be left in the root network namespace; the interface setup script will inform you of this. In my case, the external USB 3 Dual band adapter named `wlxf48ceb9b7044` does not, so it is left in the root network namespace.
 
 Add these names to the table. I add the name 'root' for interfaces that are left in the root network namespace. Note: the bandwidth monitoring interfaces will not have IP addresses or aliases, and they are always assigned to the `bwmonitor` network namespace.
 
