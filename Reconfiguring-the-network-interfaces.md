@@ -29,10 +29,6 @@ Edit `/etc/rc.local` once again:
 
 `sudo nano /etc/rc.local`
 
-Un-comment the line as show below:
-
-`sudo nano /etc/rc.local`
-
 Un-comment the line, as shown here:
 
 ```
