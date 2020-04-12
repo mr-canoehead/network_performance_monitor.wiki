@@ -12,7 +12,7 @@
 <hr>
 
 ### Adding cron job entries for network performance tests
-The various performance tests (iperf3, speedtest-cli, etc.) are scheduled via jobs in the `pi` user's crontab.
+The performance tests are scheduled via jobs in the `pi` user's crontab.
 
 Logged in as the `pi` user, edit the crontab:
 
