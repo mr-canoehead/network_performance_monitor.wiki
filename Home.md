@@ -5,7 +5,7 @@ This project is intended for use by people who have at least a basic knowledge o
 ## Submitting issues
 Please keep in mind that the issue tracking system is not a support forum; it is intended for notifying the project team of reproducible issues with the setup and operation of the system, or of issues with documentation.
 
-If you have a USB 3 network adapter that works well with this project (supports Network Namespaces), please submit an issue with the <b>network adapter info</b> label and include the make, model, and (if possible) revision number of the adapter. I will add a list of supported network adapters to the Wiki in the near future.
+If you have a USB 3 network adapter that works well with this project (supports Network Namespaces), please submit an issue with the <b>network adapter info</b> label and include the make, model, and (if possible) revision number of the adapter. I will add this info to the [Supported network adapters](https://github.com/mr-canoehead/network_performance_monitor/wiki/Supported-network-adapters) page in the Wiki.
 
 ## Pull requests
 <b>Please avoid surprise pull requests.</b>
