@@ -123,14 +123,7 @@ Here is my completed table at the end of this procedure:
   </tr>
 </table>
 
-<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="5%"><b> Note: The IP addresses shown in this table are provided as an example. The addresses you assign to your network interfaces and the address of the d|Interface Name|Description|Purpose|IPv4 Address|Alias|Network Namespace|
-|-|-|-|-|-|-|
-|enxb827eb16f253|Integrated Ethernet|Test execution interface|10.1.2.100|if_lan|ns_enxb827eb16f253|
-|wlan0|Integrated wireless|2.4 GHz wireless target|10.1.2.101|if_2.4GHz|ns_wlan0|
-|wlxf48ceb9b7044|D-Link wireless|5 GHz wireless target|10.1.2.102|if_5GHz|ns_wlxf48ceb9b7044|
-|enxd03745448f0c|TP-Link Ethernet|Bandwidth monitoring bridge<p>(ISP Modem LAN port)|n/a|n/a|bwmonitor|
-|enxd0374550b94b|TP-Link Ethernet|Bandwidth monitoring bridge<p>(Router WAN port)|n/a|n/a|bwmonitor|
-efault gateway must match your network.
+<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="5%"><b> Note: The IP addresses shown in this table are provided as an example. The addresses you assign to your network interfaces and the address of the default gateway must match your network.
 
 <hr>
 
