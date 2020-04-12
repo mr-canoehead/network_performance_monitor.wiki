@@ -1,6 +1,6 @@
 ## Welcome to the Network Performance Monitor Wiki
 
-This project is intended for use by people who have at least a basic knowledge of Linux and networking. Familiarity with these subjects will increase the likelihood that you will be able to implement and use the system successfully. Please follow the installation instructions carefully, as missing a critical step may cause the system to not function properly.
+This project is intended for use by people who have at least a basic knowledge of Linux and networking. Familiarity with these subjects will increase the likelihood that you will be able to implement and use the system successfully. Please follow the installation guide carefully, as missing a critical step may cause the system to not function properly.
 
 ## Submitting issues
 Please keep in mind that the issue tracking system is not a support forum; it is intended for notifying the project team of reproducible issues with the setup and operation of the system, or of issues with documentation.
