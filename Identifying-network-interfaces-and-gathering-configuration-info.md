@@ -1,6 +1,6 @@
 ## Identifying your network adapters
 
-When many network adapters are connected to the same machine, it quickly becomes confusing as to which physical network adapter corresponds to which interface name listed by the operating system. There are commands that can be used to flash the LED on an adapter in order to identify it, but not all adapters support this feature (none of mine do).
+When many network adapters are connected to the same machine, it quickly becomes confusing as to which physical network adapter corresponds to which interface name listed by the operating system. There are commands that can be used to flash the LED on an adapter in order to identify it, but not all adapters support this feature - none of mine do.
 
 To alleviate this problem, I suggest following the procedure described below. While it may seem tedious, it will pay dividends later as you configure the system.
 
@@ -69,9 +69,9 @@ And finally, I plug in the D-Link dual band adapter that I’ll use as the 5 GHz
 
 Now, have a set of static IPv4 addresses for your subnet ready; these will be assigned to the non-bridge interfaces. Make sure that these IP addresses are not already in use, and that they won’t be assigned to other devices by your router via DHCP. Add these to the table, along with aliases (‘friendly names’) for the non-bridge interfaces. The aliases will be used on the daily report, making it easier to interpret.
 
-The system will create network namespaces with the name `ns_<interface_name>` for each non-bridge interface, so for example the network interface `wlan0` will be assigned to the network namespace `ns_wlan0`. Add these names to the table. Note: the bandwidth monitoring interfaces will not have IP addresses or aliases, and they are always assigned to the `bwmonitor` network namespace.
 
-Here is my completed table at the end of this procedure:
+
+Here is my table at the end of this procedure:
 <table>
   <tr>
     <th>Interface Name</th>
@@ -87,7 +87,7 @@ Here is my completed table at the end of this procedure:
     <td>Test execution interface</td>
     <td>10.1.2.100</td>
     <td>if_lan</td>
-    <td>ns_enxb827eb16f253</td>
+    <td></td>
   </tr>
   <tr>
     <td>wlan0</td>
@@ -95,7 +95,7 @@ Here is my completed table at the end of this procedure:
     <td>2.4 GHz wireless testing target</td>
     <td>10.1.2.101</td>
     <td>if_2.4GHz</td>
-    <td>ns_wlan0</td>
+    <td></td>
   </tr>
   <tr>
     <td>wlxf48ceb9b7044</td>
@@ -103,7 +103,7 @@ Here is my completed table at the end of this procedure:
     <td>5GHz wireless target</td>
     <td>10.1.2.102</td>
     <td>if_5GHz</td>
-    <td>ns_wlxf48ceb9b7044</td>
+    <td></td>
   </tr>
   <tr>
     <td>enxd03745448f0c</td>
@@ -111,7 +111,7 @@ Here is my completed table at the end of this procedure:
     <td>Bandwidth monitoring bridge<p>(ISP Modem LAN port)</td>
     <td>n/a</td>
     <td>n/a</td>
-    <td>bwmonitor</td>
+    <td></td>
   </tr>
   <tr>
     <td>enxd0374550b94b</td>
@@ -119,7 +119,7 @@ Here is my completed table at the end of this procedure:
     <td>Bandwidth monitoring bridge<p>(Router WAN port)</td>
     <td>n/a</td>
     <td>n/a</td>
-    <td>bwmonitor</td>
+    <td></td>
   </tr>
 </table>
 
