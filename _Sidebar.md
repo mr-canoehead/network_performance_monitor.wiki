@@ -20,10 +20,10 @@
 
 <b>Additional Information</b>
 
+- [Supported network adapters](https://github.com/mr-canoehead/network_performance_monitor/wiki/Supported-network-adapters)
+
 - [Reconfiguring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Reconfiguring-the-network-interfaces)
 
 - [Sample configuration files from a working system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Sample-configuration-files-from-a-working-system)
 
 - [System design diagram](https://github.com/mr-canoehead/network_performance_monitor/wiki/System-design-diagram)
-
-- [Supported network adapters](https://github.com/mr-canoehead/network_performance_monitor/wiki/Supported-network-adapters)
