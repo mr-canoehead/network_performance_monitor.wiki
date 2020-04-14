@@ -20,7 +20,7 @@ To schedule report generation, add a cron job; as the 'pi' user run the followin
 
 Add a new job:
 
-0 1 * * * python /opt/netperf/netperf_report.py > /dev/null
+`0 1 * * * python /opt/netperf/netperf_report.py > /dev/null`
 
 This will schedule a report to be generated for the previous day's data. The report will be generated at 1am daily.
 
