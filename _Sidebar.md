@@ -10,7 +10,7 @@
 
 - [Identifying network interfaces...](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
 
-- [Configuring network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-network-interfaces)
+- [Configuring the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-system)
 
 - [Commissioning the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commissioning-the-system:-adding-rc.local-entries,-installing-the-bandwidth-monitoring-bridge,-etc.)
 
