@@ -10,9 +10,7 @@ Choose the data storage folder you configured earlier:
 ### Configure the data usage quota
 The script will prompt you to configure a data usage quota. If you have a metered Internet connection, i.e. you do not have unlimited data on your Internet service plan, you may wish to configure a data usage quota. This will prevent excessive data usage in situations where the Network Performance Monitor is allowed to run for an extended period of time.
 
-With a data usage quota configured, the system will stop performing Internet speed tests when the data usage quota is reached. It will resume running these tests when the data usage quota is reset. For more information about managing the data usage quota, refer to the page:
-
-<Managing the data usage quota>
+With a data usage quota configured, the system will stop performing Internet speed tests when the data usage quota is reached. It will resume running these tests when the data usage quota is reset. For more information about managing the data usage quota, refer to the page [Managing the data usage quota](https://github.com/mr-canoehead/network_performance_monitor/wiki/Managing-the-data-usage-quota)
 
 ### Configure the network interfaces
 The setup script will now step you through the interface selection and setup process. Use the information from your interface info table to populate the various input boxes when prompted.
