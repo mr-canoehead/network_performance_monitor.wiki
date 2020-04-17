@@ -6,6 +6,7 @@ We'll use `/etc/rc.local` to automatically run the interface configuration scrip
 Add the following lines, right above `exit 0`
 
 ```
+/opt/netperf/tools/fix_log.sh
 /usr/bin/python /opt/netperf/configure_interfaces.py
 /sbin/runuser -l pi -c 'python /opt/netperf/netperf_db.py &'
 ```
