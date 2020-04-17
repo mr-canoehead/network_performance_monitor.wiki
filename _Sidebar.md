@@ -20,6 +20,8 @@
 
 <b>Additional Information</b>
 
+- [Managing the data usage quota](https://github.com/mr-canoehead/network_performance_monitor/wiki/Managing-the-data-usage-quota)
+
 - [Supported network adapters](https://github.com/mr-canoehead/network_performance_monitor/wiki/Supported-network-adapters)
 
 - [Reconfiguring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Reconfiguring-the-network-interfaces)
