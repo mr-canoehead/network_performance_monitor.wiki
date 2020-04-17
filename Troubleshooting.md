@@ -40,9 +40,12 @@ You can watch for messages as they are written to the file by 'tailing' it, e.g.
 The log level used by the various processes is set by an entry in the system configuration file `/opt/netperf/config/netperf.json`, the default level is `INFO`.
 
 You can increase the log level by changing this setting, for example: to use the highest level of logging, change the setting to `DEBUG`:
-`"log_level": "DEBUG",` 
 
-Some process, such as test_network.py, will pick up this change the next time they are run via the crontab. Other process, including the bandwidth monitoring daemon and the database daemon, need to be restarted to pick up the change. The simplest way to restart these processes is to simply reboot the Network Performance Monitor server.
+`sudo /opt/netperf/netperf_settings.py --set log_level --value DEBUG` 
+
+This will change the log_level setting in the application config file. While you can edit the file directly, this method is safer; it prevents formatting errors from being introduced into the configuration file.
+
+Some process, such as test_network.py, will pick up this change the next time they are run via the crontab. Other process, including the bandwidth monitoring daemon and the database daemon, need to be restarted to pick up the change. The easiest way to restart these processes is to reboot the Network Performance Monitor server.
 
 ## Database table row counts
 
