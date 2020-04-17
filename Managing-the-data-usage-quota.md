@@ -1,6 +1,7 @@
 When a data usage quota is configured, the system keeps track of a running total of the amount of data used for Internet speed testing. This can add up over time, so to prevent excessive data usage on metered Internet connections I suggest setting a data usage quota.
 
-With a data usage quota configured, the system will stop performing Internet speed tests when the quota is reached. The system will resume Internet speed tests when you reset the running total back to zero.
+With a data usage quota configured, the system will stop performing Internet speed tests when the quota is reached. The system will resume Internet speed tests when you reset the running total back to zero. The current running total and data usage quota values are shown on the daily report. The system will add a warning to the report if the data usage quota has been reached.
+
 ### Configuring the data usage quota
 The system setup script gives you an opportunity to configure the data usage quota. You can also manage the settings at any time using the following commands.
 
