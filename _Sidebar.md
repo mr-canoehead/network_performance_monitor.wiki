@@ -28,6 +28,8 @@
 
 - [Troubleshooting](https://github.com/mr-canoehead/network_performance_monitor/wiki/Troubleshooting)
 
+- [Accessing the default network namespace](https://github.com/mr-canoehead/network_performance_monitor/wiki/Accessing-the-default-network-namespace)
+
 - [Sample configuration files from a working system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Sample-configuration-files-from-a-working-system)
 
 - [System design diagram](https://github.com/mr-canoehead/network_performance_monitor/wiki/System-design-diagram)
