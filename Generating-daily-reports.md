@@ -6,13 +6,13 @@ On my test system, the directory is:
 
 `/mnt/usb_storage/netperf/f216f253/reports`
 
-where `<client_id>` is an id derived from the CPU serial number of the computer the system is running on (leading zeros are stripped). The name of the report will be in the form:
+where `<client_id>` is a checksum of `/etc/machine-id`. The name of the report will be in the form:
 
-`<client_id>_<YYYYMMDD>_netperf.pdf`
+`netperf_<YYYYMMDD>.pdf`
 
 e.g.:
 
-`f216f253_20200326_netperf.pdf`
+`netperf_20200326.pdf`
 
 To schedule report generation, add a cron job; as the 'pi' user run the following command:
 
