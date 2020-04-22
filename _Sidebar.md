@@ -33,3 +33,5 @@
 - [Sample configuration files from a working system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Sample-configuration-files-from-a-working-system)
 
 - [System design diagram](https://github.com/mr-canoehead/network_performance_monitor/wiki/System-design-diagram)
+
+- [LaTeX integration: generating the PDF reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/LaTeX-integration:-generating-the-PDF-reports)
