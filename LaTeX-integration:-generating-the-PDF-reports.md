@@ -8,7 +8,7 @@ At a high level, here is what the report generation script `netperf_report.py` d
 - generates the graph image files using matplotlib
 - generates a list of key-value pairs containing the values to be used for populating the report
   (e.g. paths to the graph image files to be included in the report)
-- invokes pdflatex to compile the daily report template and generate the final PDF report file.
+- invokes `pdflatex` to compile the daily report template and generate the final PDF report file.
 
 ### Report key-values
 This was the linchpin of integrating the LaTeX report with the Python application. I use the `pgfkeys` LaTeX package which provides a nice tree-like structure for storing and querying keys and their associated values.
