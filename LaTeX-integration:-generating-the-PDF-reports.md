@@ -46,8 +46,8 @@ Now we can query the key-values like this:
 
 LaTeX has its own scripting language which is useful for handling variable content. I use this scripting to:
 
-1. determine whether to include the bandwidth measurement graph if there are readings for the reporting day, or to instead display a message in the report - "There are no bandwidth readings for the reporting day"
-2. iterate over the list of iperf3 test targets and create a subsection for each one with its own iperf3 performance graph and metrics.
+- determine whether to include the bandwidth measurement graph if there are readings for the reporting day, or to instead display a message in the report - "There are no bandwidth readings for the reporting day"
+- iterate over the list of iperf3 test targets and create a subsection for each one with its own iperf3 performance graph and metrics.
 
 Take a look at the report template `/opt/netperf/templates/netperf_report_template.tex` to see how this scripting is used, e.g. `\foreach \interface in \interfaces {...}`
 
