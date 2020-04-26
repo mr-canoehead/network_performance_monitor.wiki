@@ -22,7 +22,7 @@ Now reboot the RPi. It will boot normally, and will request a DHCP address on th
 ### Run the setup_interfaces.sh script
 Run the interface setup script, it will step you through configuring each interface (same procedure as during the initial system installation):
 
-`sudo /opt/netperf/setup_interfaces.py`
+`sudo /opt/netperf/setup_interfaces.sh`
 
 ### Enable the interface configuration script
 Edit `/etc/rc.local` once again:
