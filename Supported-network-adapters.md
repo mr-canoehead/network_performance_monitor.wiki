@@ -48,11 +48,11 @@ First, list the wireless interfaces - this gives us the physical name of each in
 
 e.g. the integrated WiFi interface on my RPi 3B+ has the physical name `phy0`
 
-Then use the `iw list` command to list the properties of the wireless interfaces:
+Then use the `iw phy` command to list the properties of the wireless interface:
 
-`iw list`
+`iw phy phy0 info`
 
-The output of this command includes the interfaces' physical names and their capabilities. Look for the following in the output:
+The output of this command includes the interface's capabilities. Look for the following in the output:
 ```
 Supported commands:
 ...
