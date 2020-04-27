@@ -1,19 +1,20 @@
+### Introduction
+The Network Performance Monitor is a highly configurable system. A basic configuration is a Raspberry Pi 4B with no additional external network adapters. This provides a system with the following capabilities:
+- Internet speed tests
+- Internet outage detection
+- name resolution tests
+- local network performance tests for one WiFi network (2.4GHz or 5GHz)
+
+The Bandwidth Monitor feature can be enabled by adding two external USB 3 Gigabit Ethernet adapters. In addition to the capabilities listed above, this feature adds the ability to view bandwidth usage patterns throughout the day.
+
+If you wish to monitor the performance of an additional WiFi network, an external USB 3 dual band WiFi adapter can be added to the system.
+
 ### System server
 I highly recommend using a Raspberry Pi 4B for this project. The RPi 4B has high speed USB 3 ports, and it does not have the design issues that limit the speed of network interfaces as with the RPi 3B+.
 
-The RPi 4B has only 2 high speed USB 3 ports which is not enough to support the three external network adapters typically used with this project. I recommend that you purchase a high speed USB 3 hub and connect it to one of the USB 3 ports on the Pi. A RPi 4B with a USB 3 hub will provide the fast speeds needed to drive the gigabit Ethernet bridge adapters and an external USB 3 Dual band WiFi adapter.
- 
+If you are using more than two external USB 3 network adapters with the system I recommend using a USB 3 hub connected to one of the high speed USB 3 ports on the RPi 4B.
 ### Network adapters
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"><i> Note: if you identify USB 3 Ethernet or USB 3 Dual Band WiFi network adapters that work well with this project, please update the project team by submitting an issue with the 'network adapter info' label, and include the make, model number and (if possible) the version number of the adapter. I will add this info to the [Supported network adapters](https://github.com/mr-canoehead/network_performance_monitor/wiki/Supported-network-adapters) page of the Wiki.</i>
-
-While the system could be run with 3 network adapters (2 x Ethernet for the bandwidth monitoring bridge, 1 x Ethernet for test execution), I suggest using 5 as with my configuration:
-
-- 2 x Gigabit Ethernet adapters for the Bandwidth Monitor bridge
-- 1 x Gigabit Ethernet adapter for the test execution network namespace
-- 1 x Wireless network adapter for testing 2.4GHz wireless networks
-- 1 x Dual Band Wireless adapter for testing 5GHz wireless networks
-
-In my case I'm using the integrated Ethernet interface on the RPi 3B+ for the test execution network namespace, and the integrated wireless interface for a 2.4GHz test target.
 
 ### A note about Network Namespaces and Dual Band Wireless adapters
 
