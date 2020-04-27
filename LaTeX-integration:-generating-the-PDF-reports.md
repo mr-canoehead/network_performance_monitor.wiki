@@ -54,4 +54,4 @@ Take a look at the report template `/opt/netperf/templates/netperf_report_templa
 <br>
 
 
-If you have questions about the report generation process that aren't answered here, please contact the repository owner.
+If you have further questions about the report generation process, please contact the repository owner.
