@@ -36,3 +36,28 @@ These interfaces support the command used to assign an interface to a Network Na
 </table>
 
 1) The DWA-182 has no kernel support and no official Linux driver.
+
+## Verifying support for Network Namespaces
+For Ethernet interfaces I haven't found a way to determine if they (or rather their Linux drivers) support network namespaces. However, it seems that most Ethernet adapters do support the command used to switch network namespaces. The interface configuration script `/opt/netperf/configure_interfaces.py` that runs at boot time will print an error message if it fails to move the interface to its assigned network namespace.
+
+For wireless network interfaces like the integrated WiFi adapter on the RPi we can use the following commands to verify support for network namespaces:
+
+First, list the wireless interfaces - this gives us the physical name of each interface:
+
+`iw dev`
+
+e.g. the integrated WiFi interface on my RPi 3B+ has the physical name `phy0`
+
+Then use the `iw list` command to list the properties of the wireless interfaces:
+
+`iw list`
+
+The output of this command includes the interfaces' physical names and their capabilities. Look for the following in the output:
+```
+Supported commands:
+...
+* set_wiphy_netns
+...
+```
+If `set_wiphy_netns` is listed, the adapter's driver supports switching network namespaces. If it doesn't appear, the driver doesn't support the command and the interface will be left in the default (root) network namespace.
+
