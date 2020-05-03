@@ -15,6 +15,12 @@ These interfaces support the command used to assign an interface to a Network Na
     <td>UE300(UN)</td>
     <td>3.1</td>
   </tr>
+  <tr>
+    <td>Vantec</td>
+    <td>USB 3.0 to Dual Gigabit Ethernet</td>
+    <td>CB-U320GNA</td>
+    <td></td>
+  </tr>
 </table>
 
 #### <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"> Avoid the following network adapters:
