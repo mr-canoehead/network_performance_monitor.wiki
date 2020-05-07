@@ -39,9 +39,17 @@ These interfaces support the command used to assign an interface to a Network Na
     <td>4.02</td>
     <td>1</td>
   </tr>
+  <tr>
+    <td>StarTech</td>
+    <td>USB 3.0 to Dual Gigabit Ethernet Adapter with USB Port</td>
+    <td>USB32000SPT</td>
+    <td></td>
+    <td>2</td>
+  </tr>
 </table>
 
 1) The DWA-182 has no kernel support and no official Linux driver.
+2) When testing the StarTech USB32000SPT I experienced slow transfer speeds (half of expected) and high packet loss, particularly when performing iperf3 tests between the two interfaces on this adapter. When configured as a transparent Ethernet bridge it caused intermittent loss of Internet connectivity.
 
 ## Verifying support for Network Namespaces
 For Ethernet interfaces I haven't found a way to determine if they (or rather their Linux drivers) support network namespaces. However, it seems that most Ethernet adapters do support the command used to switch network namespaces. The interface configuration script `/opt/netperf/configure_interfaces.py` that runs at boot time will print an error message if it fails to move the interface to its assigned network namespace.
