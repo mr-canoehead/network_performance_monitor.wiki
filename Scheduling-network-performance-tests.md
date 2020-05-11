@@ -36,6 +36,8 @@ The crontab changes take effect the moment you save it, you do not need to reboo
 
 Allow the system to run for a couple of hours to collect some data before generating your first report. To verify that the tests are being executed, you can periodically run the `/opt/netperf/tools/db_rowcounts.sh` tool to view the number of rows in the various tables. The row counts should increase according to the job schedule you created.
 
+You can view network performance graphs using the [Dashboard web page](https://github.com/mr-canoehead/network_performance_monitor/wiki/Dashboard-web-page), the graphs on the web page update automatically whenever network tests are performed.
+
 <hr>
 
 [<b>Proceed to the next step: Generating daily reports</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
