@@ -19,6 +19,7 @@
 - [Generating daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
 
 <b>Additional Information</b>
+- [Dashboard web page](https://github.com/mr-canoehead/network_performance_monitor/wiki/Dashboard-web-page)
 
 - [Managing the data usage quota](https://github.com/mr-canoehead/network_performance_monitor/wiki/Managing-the-data-usage-quota)
 
