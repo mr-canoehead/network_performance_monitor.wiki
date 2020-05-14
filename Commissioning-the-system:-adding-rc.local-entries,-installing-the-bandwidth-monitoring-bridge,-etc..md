@@ -33,11 +33,11 @@ You can now `ssh` to the Pi using one of the configured IP addresses.
 
 ### Verifying database activity
 
-Since the interface configuration script starts the bandwidth monitor daemon, bandwidth readings should now be flowing into the database. To confirm this, run the following script; it lists table names and row counts:
+Since the interface configuration script starts the bandwidth monitor daemon, bandwidth readings should now be flowing into the database. To confirm this, run the following command; it lists table names and row counts, updating once per second:
 
-`/opt/netperf/tools/db_rowcounts.sh`
+`watch -n 1 /opt/netperf/tools/db_rowcounts.sh`
 
-Wait a few seconds, then run the script again; the row count of the bandwidth table should increment about once per second.
+The bandwidth table count should increase by 1 count per second (the count shown on the screen may skip numbers due to a difference between the `watch` command interval and the database update interval).
 
 You can also run the `bridge_watcher` script to view rx/tx Mbps values for the Ethernet bridge:
 
