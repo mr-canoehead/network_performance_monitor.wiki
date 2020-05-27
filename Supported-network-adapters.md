@@ -8,27 +8,32 @@ These interfaces support the command used to assign an interface to a Network Na
     <th>Type</th>
     <th>Model</th>
     <th>Revision</th>
+    <th>Notes</th>
   </tr>
   <tr>
     <td>TP-Link</td>
     <td>USB 3.0 to Gigabit Ethernet</td>
     <td>UE300(UN)</td>
     <td>3.1</td>
+    <td></td>
   </tr>
   <tr>
     <td>Vantec</td>
     <td>USB 3.0 to Dual Gigabit Ethernet</td>
     <td>CB-U320GNA</td>
     <td></td>
+    <td>1</td>
   </tr>
   <tr>
     <td>Anker</td>
     <td>USB 3.0 to Gigabit Ethernet Adapter</td>
     <td>AK-A7610011</td>
     <td></td>
+    <td></td>
   </tr>
 </table>
-
+1) The Vantec CB-U320GNA adapter seems to consume a lot of power (it is always very warm when operating), I recommend that it be connected to the RPi via a powered USB 3 hub.
+ 
 #### <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"> Avoid the following network adapters:
 <table>
   <tr>
