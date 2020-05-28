@@ -32,7 +32,7 @@ These interfaces support the command used to assign an interface to a Network Na
     <td></td>
   </tr>
 </table>
-1) The Vantec CB-U320GNA adapter seems to consume a lot of power (it is always very warm when operating), I recommend that it be connected to the RPi via a powered USB 3 hub.
+1) According to Vantec the CB-U320GNA adapter draws a maximum current of 400mA
  
 #### <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"> Avoid the following network adapters:
 <table>
