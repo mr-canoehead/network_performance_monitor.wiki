@@ -28,7 +28,7 @@ On a Raspberry Pi it is critical to use external storage for the SQLite3 databas
 I am currently testing a [Western Digital SN550 250GB NVMe SSD](https://www.westerndigital.com/products/internal-drives/wd-blue-nvme-ssd) using a [Plugable NVMe USB 3.1 enclosure](https://plugable.com/products/usbc-nvme/), this seems to be a good solution for external storage. I configured the Pi to boot from the NVMe drive by following [this tutorial](https://www.tomshardware.com/news/boot-raspberry-pi-from-usb,39782.html).
 
 ## Operating system
-The project has been designed, built, and tested using Raspbian (the Raspberry Pi port of Debian). While it is likely possible to run this project on other Debian-derived operating systems, currently the only supported OS is Raspbian.
+The project has been designed, built, and tested using Raspberry Pi OS Lite (the Raspberry Pi port of Debian). While it is likely possible to run this project on other Debian-derived operating systems, currently the only supported OS is Raspberry Pi OS Lite.
 
 <hr>
 
