@@ -32,7 +32,7 @@ The project has been designed, built, and tested using Raspbian (the Raspberry P
 
 <hr>
 
-[<b>Proceed to the next step: Initial Raspbian setup</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspbian-setup)
+[<b>Proceed to the next step: Initial Raspberry Pi OS setup</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspberry-Pi-OS-setup)
 
 
 
