@@ -2,7 +2,7 @@
 
 - [Recommended equipment](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
 
-- [Initial Raspbian setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspbian-setup)
+- [Initial Raspberry Pi OS setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspberry-Pi-OS-setup)
 
 - [Preparing a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
 
