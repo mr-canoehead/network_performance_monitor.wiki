@@ -8,5 +8,27 @@ The dashboard web page can be used to view any daily reports that have been gene
 Historical performance data can be viewed by selecting a prior date using the 'View date' menu item. Any data collected by the system for the selected date will be used to populate the performance graphs. When viewing data for prior days the system shows a bandwidth usage graph with measurements averaged over 10 minute intervals for the selected date.
 ## Accessing the Dashboard web page
 The Dashboard web page is served via services running in the root network namespace. It can be accessed by pointing your web browser to the IP address of the interface configured in the root network namespace. For example on my development system I access the Dashboard web page by entering the url: http://10.1.2.110 in my browser's address bar.
+## Configuring NGINX with a non-standard port
+This project uses NGINX to serve the dashboard web page. By default the web server listens for connections on the standard  HTTP port 80. If you are running other services on your Raspberry Pi and wish to configure NGINX to use a different port (e.g. 8080) you can modify the site configuration file:
 
+`sudo nano /etc/nginx/sites-available/netperf-dashboard`
+
+change the port number in the first two lines of the `server` section (I'm using port 8080 for this example):
+```
+listen 8080 default_server;
+listen [::]:8080 default_server;
+```
+in the `location /socket.io/` section, set the proxy host value to `$http_host`
+
+`proxy_set_header        Host                    $http_host;`
+
+save your changes and restart the NGINX service:
+
+`sudo service nginx restart`
+
+The dashboard web page can now be accessed via the port number you specified, e.g.:
+
+`http://<server_ip>:8080`
+
+where `<server_ip>` is the IP address of the interface configured in the root network namespace on the Raspberry Pi.
 
