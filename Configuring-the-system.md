@@ -12,6 +12,15 @@ The script will prompt you to configure a data usage quota. If you have a metere
 
 With a data usage quota configured, the system will stop performing Internet speed tests when the data usage quota is reached. It will resume running these tests when the data usage quota is reset. Refer to the page [Managing the data usage quota](https://github.com/mr-canoehead/network_performance_monitor/wiki/Managing-the-data-usage-quota) for more information.
 
+### Configure the web server port
+The script will prompt you to choose a port for the NGINX web server to listen on. Most users should select port 80, the standard web server port.
+
+If you intend to run other HTTP services on your Raspberry Pi you can choose a different port so that NGINX does not conflict with those services. This will affect how you access the dashboard web page; for example if you choose the alternate port 8080, you will access the dashboard web page via the following URL:
+
+`http://<server_ip>:8080`
+
+where `<server_ip>` is the ip address of the network interface configured in the root network namespace.
+
 ### Configure the network interfaces
 The setup script will now step you through the interface selection and setup process. Use the information from your interface info table to populate the various input boxes when prompted.
 
