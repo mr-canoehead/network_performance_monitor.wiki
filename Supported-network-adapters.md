@@ -18,6 +18,13 @@ These interfaces support the command used to assign an interface to a Network Na
     <td></td>
   </tr>
   <tr>
+    <td>TP-Link</td>
+    <td>USB 3.0 to Gigabit Ethernet</td>
+    <td>UE330(UN)</td>
+    <td>2.0</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>Vantec</td>
     <td>USB 3.0 to Dual Gigabit Ethernet</td>
     <td>CB-U320GNA</td>
