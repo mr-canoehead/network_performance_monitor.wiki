@@ -21,10 +21,10 @@ Logged in as the `pi` user, edit the crontab:
 Add job schedules as follows:
 
 ```
-5,35 * * * * python /opt/netperf/test_network.py isp > /dev/null
-*/10 * * * * python /opt/netperf/test_network.py local > /dev/null; python /opt/netperf/test_network.py dns > /dev/null
-* * * * * sleep 45 > /dev/null; python /opt/netperf/test_network.py internet_ping > /dev/null
-15 0 * * * python /opt/netperf/prune_db.py > /dev/null
+5,35 * * * * python3 /opt/netperf/test_network.py isp > /dev/null
+*/10 * * * * python3 /opt/netperf/test_network.py local > /dev/null; python3 /opt/netperf/test_network.py dns > /dev/null
+* * * * * sleep 45 > /dev/null; python3 /opt/netperf/test_network.py internet_ping > /dev/null
+15 0 * * * python3 /opt/netperf/prune_db.py > /dev/null
 ```
 This schedule does the following:
 - runs speedtest-cli to test Internet speed twice per hour, at 5 and 35 minutes past the hour
