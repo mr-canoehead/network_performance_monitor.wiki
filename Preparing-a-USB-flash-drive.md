@@ -11,9 +11,9 @@ Do not use NTFS or FAT formats, as these will cause issues with file permissions
 
 Now we will configure Raspberry Pi OS to automatically mount the USB flash drive at boot time.
 
-Find the UUID of the flash drive. In my case, the device name of the USB flash drive is `/dev/sda`:
+Find the UUID of the flash drive. In my case, the device name of the USB flash drive is `/dev/sda1`:
 
-`sudo blkid /dev/sda | awk -F'"' '{print $2}'`
+`sudo blkid /dev/sda1 | awk -F'"' '{print $2}'`
 
 Example output:
 
