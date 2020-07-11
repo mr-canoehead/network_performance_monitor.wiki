@@ -13,7 +13,7 @@ Now we will configure Raspberry Pi OS to automatically mount the USB flash drive
 
 Find the UUID of the target partition on the flash drive. In my case, the device name of the USB flash drive is `/dev/sda` and the target partition is `/dev/sda1`:
 
-`sudo blkid /dev/sda1 | awk -F'"' '{print $2}'`
+`sudo blkid -s UUID -o value /dev/sda1`
 
 Example output:
 
