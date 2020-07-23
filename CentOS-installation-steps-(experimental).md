@@ -36,7 +36,7 @@ This must be done before running the package installer script which references `
 
 #### Create the data directory
 
-Since we're installing on a PC there is SD card to worry about, so you can put the data directory in a location of your choosing. I use `/data/netperf`:
+Since we're installing on a PC there is no SD card to worry about, so you can put the data directory in a location of your choosing. I use `/data/netperf`:
 
 `sudo mkdir -p /data/netperf`
 
@@ -50,7 +50,7 @@ The interface configuration script and database daemon are now run via systemd u
 
 #### Reboot
 
-After rebooting check that the interfaces are configured correctly in their namespaces. You can also do the usual checks to make sure things are working, e.g.:
+After rebooting check that the interfaces are configured correctly in their network namespaces. You can also do the usual checks to make sure things are working, e.g.:
 
 `/opt/netperf/tools/db_rowcounts.sh`
 
@@ -69,6 +69,7 @@ Edit the `pi` user's crontab and add the tasks:
 */10 * * * * python3 /opt/netperf/test_network.py local > /dev/null; python3 /opt/netperf/test_network.py dns > /dev/null
 * * * * * sleep 45 > /dev/null; python3 /opt/netperf/test_network.py internet_ping > /dev/null
 15 0 * * * python3 /opt/netperf/prune_db.py > /dev/null
+0 1 * * * python3 /opt/netperf/netperf_report.py > /dev/null
 ``` 
 
 Data will start being generated according to the test schedules, you can view the data via the dashboard web page. The web page can be accessed via the IP address of the interface configured in the root network namespace, e.g. on my system I access it via `http://10.1.2.150`
