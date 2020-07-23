@@ -4,7 +4,7 @@ The main Wiki will be updated with unified instructions when the CentOS branch i
 
 #### CentOS installation
 
-Choose a Basic installation (not Server) with no additional options selected.
+Choose a Minimal install (not Server) with no additional options selected.
 
 #### Update the OS
 
