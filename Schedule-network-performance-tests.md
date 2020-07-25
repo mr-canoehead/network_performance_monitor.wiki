@@ -40,5 +40,5 @@ You can view network performance graphs using the [Dashboard web page](https://g
 
 <hr>
 
-[<b>Proceed to the next step: Generating daily reports</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
+[<b>Proceed to the next step: Generate daily reports</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generate-daily-reports)
 
