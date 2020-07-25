@@ -1,8 +1,6 @@
-Reboot the system:
+The setup script installed services that will configure the network interfaces and start the database task during the boot process. Reboot the system:
 
 `sudo reboot`
-
-Services installed by the setup script will configure the network interfaces and start the database task.
 
 ### Install the bandwidth monitoring Ethernet bridge
 If you configured the Bandwidth Monitor option, now is the time to insert the bandwidth monitoring bridge between your router and ISP modem:
@@ -19,7 +17,7 @@ Now ping the testing interfaces using their IP addresses from the interface conf
 
 You can now `ssh` to the Pi using one of the configured IP addresses.
 
-### Verifying database activity
+### Verify database activity
 
 Since the interface configuration script starts the bandwidth monitor daemon, bandwidth readings should now be flowing into the database. To confirm this, run the following command; it lists table names and row counts, updating once per second:
 
