@@ -27,3 +27,9 @@ sudo chown pi:pi /data/netperf
 We'll use `git` to download the project files from the repository:
 
 `sudo dnf install -y git`
+
+<hr>
+
+[<b>Proceed to the next step: Install project files and required software packages</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-project-files-and-required-software-packages)
+
+
