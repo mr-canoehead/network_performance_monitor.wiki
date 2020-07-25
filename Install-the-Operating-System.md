@@ -72,4 +72,4 @@ We'll use `git` to download the project files from the repository:
 
 <hr>
 
-[<b>Proceed to the next step: Install project files and required software packages</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-project-files-and-required-software-packages)
+[<b>Proceed to the next step: Prepare a USB flash drive</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Prepare-a-USB-flash-drive)
