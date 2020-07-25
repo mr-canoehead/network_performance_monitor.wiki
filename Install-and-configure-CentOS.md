@@ -23,3 +23,7 @@ The application data directory will be used to store the database, log file, and
 sudo mkdir -p /data/netperf
 sudo chown pi:pi /data/netperf
 ```
+### Install `git`
+We'll use `git` to download the project files from the repository:
+
+`sudo dnf install -y git`
