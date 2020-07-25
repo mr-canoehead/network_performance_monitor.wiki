@@ -90,4 +90,4 @@ If at some point you need to reconfigure the network interfaces, for example whe
 
 <hr>
 
-[<b>Proceed to the next step: Commissioning the system</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commissioning-the-system:-adding-rc.local-entries,-installing-the-bandwidth-monitoring-bridge,-etc.)
+[<b>Proceed to the next step: Commission the system</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commission-the-system)
