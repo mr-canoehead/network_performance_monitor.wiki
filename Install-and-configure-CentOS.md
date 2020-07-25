@@ -1,0 +1,25 @@
+
+### Install CentOS 8
+This project has been tested with CentOS 8. When installing CentOS choose a Minimal install (not Server) with no additional options selected; this is the configuration that was used for developing and testing CentOS compatibility. Other configurations of CentOS 8 may work, but they have not been verified.
+
+### Update the OS
+After the initial installation, update the operating system:
+
+```
+sudo dnf check-update
+sudo dnf update -y
+```
+### Add the 'pi' user
+For compatibility reasons we need to add the `pi` user which doesn't exist on CentOS installations:
+```
+sudo adduser pi
+sudo passwd pi
+```
+### Create the data directory
+
+The application data directory will be used to store the database, log file, and reports. Create a directory in your preferred location; for development/testing purposes I have been using `/data/netperf`:
+
+```
+sudo mkdir -p /data/netperf
+sudo chown pi:pi /data/netperf
+```
