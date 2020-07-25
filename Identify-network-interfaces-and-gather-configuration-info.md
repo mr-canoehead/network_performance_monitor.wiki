@@ -1,4 +1,4 @@
-## Identifying your network adapters
+## Identify your network adapters
 
 When many network adapters are connected to the same machine, it quickly becomes confusing as to which physical network adapter corresponds to which interface name listed by the operating system. There are commands that can be used to flash the LED on an adapter in order to identify it, but not all adapters support this feature - none of mine do.
 
