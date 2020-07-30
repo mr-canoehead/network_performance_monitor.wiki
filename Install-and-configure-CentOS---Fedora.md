@@ -1,6 +1,6 @@
 
-### Install CentOS 8
-This project has been tested with CentOS 8. When installing CentOS choose a Minimal install (not Server) with no additional options selected; this is the configuration that was used for developing and testing CentOS compatibility. Other configurations of CentOS 8 may work, but they have not been verified.
+### Install CentOS 8 / Fedora
+This project has been tested with CentOS 8 and Fedora 32. When installing these operating systems choose a Minimal install with no additional options selected; this is the configuration that was used for developing and testing CentOS / Fedora compatibility. Other configurations of CentOS 8 / Fedora 32 may work, but they have not been verified.
 
 ### Update the OS
 After the initial installation, update the operating system:
