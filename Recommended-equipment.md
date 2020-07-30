@@ -10,9 +10,10 @@ The Bandwidth Monitor feature can be enabled by adding two external USB 3 Gigabi
 If you wish to monitor the performance of an additional WiFi network, an external USB 3 dual band WiFi adapter can be added to the system.
 
 ### System server
-I highly recommend using a Raspberry Pi 4B for this project. The RPi 4B has high speed USB 3 ports, and it does not have the design issues that limit the speed of network interfaces as with the RPi 3B+.
+The Raspberry Pi 4B is a good platform for this project. If you are using more than two external USB 3 network adapters with the system I recommend using a USB 3 hub connected to one of the high speed USB 3 ports on the RPi 4B.
 
-If you are using more than two external USB 3 network adapters with the system I recommend using a USB 3 hub connected to one of the high speed USB 3 ports on the RPi 4B.
+The system can also be implemented using a conventional PC running CentOS or Fedora. 
+
 ### Network adapters
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"><i> Note: if you identify USB 3 Ethernet or USB 3 Dual Band WiFi network adapters that work well with this project, please update the project team by submitting an issue with the 'network adapter info' label, and include the make, model number and (if possible) the version number of the adapter. I will add this info to the [Supported network adapters](https://github.com/mr-canoehead/network_performance_monitor/wiki/Supported-network-adapters) page of the Wiki.</i>
 
@@ -28,7 +29,10 @@ On a Raspberry Pi it is critical to use external storage for the SQLite3 databas
 I am currently testing a [Western Digital SN550 250GB NVMe SSD](https://www.westerndigital.com/products/internal-drives/wd-blue-nvme-ssd) using a [Plugable NVMe USB 3.1 enclosure](https://plugable.com/products/usbc-nvme/), this seems to be a good solution for external storage. I configured the Pi to boot from the NVMe drive by following [this tutorial](https://www.tomshardware.com/news/boot-raspberry-pi-from-usb,39782.html).
 
 ## Operating system
-The project has been designed, built, and tested using Raspberry Pi OS Lite (the Raspberry Pi port of Debian). While it is likely possible to run this project on other Debian-derived operating systems, currently the only supported OS is Raspberry Pi OS Lite.
+The project has been tested with the following operating systems:
+ - Raspberry Pi OS Lite
+ - CentOS 8
+ - Fedora 32
 
 <hr>
 
