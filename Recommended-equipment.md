@@ -32,7 +32,7 @@ The project has been designed, built, and tested using Raspberry Pi OS Lite (the
 
 <hr>
 
-[<b>Proceed to the next step: Initial Raspberry Pi OS setup</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspberry-Pi-OS-setup)
+[<b>Proceed to the next step: Install the operating system</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-the-operating-system)
 
 
 
