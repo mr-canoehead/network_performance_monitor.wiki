@@ -19,6 +19,9 @@
 - [Generate daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generate-daily-reports)
 
 <b>Additional Information</b>
+
+- [CentOS and Fedora systems](https://github.com/mr-canoehead/network_performance_monitor/wiki/CentOS-and-Fedora-systems)
+
 - [Dashboard web page](https://github.com/mr-canoehead/network_performance_monitor/wiki/Dashboard-web-page)
 
 - [Managing the data usage quota](https://github.com/mr-canoehead/network_performance_monitor/wiki/Managing-the-data-usage-quota)
