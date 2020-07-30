@@ -10,7 +10,7 @@ sudo dnf check-update
 sudo dnf update -y
 ```
 ### Add the 'pi' user
-For compatibility reasons we need to add the `pi` user which doesn't exist on CentOS installations:
+For compatibility reasons we need to add the `pi` user which doesn't exist on CentOS / Fedora installations:
 ```
 sudo adduser pi
 sudo passwd pi
