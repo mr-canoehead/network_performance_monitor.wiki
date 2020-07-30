@@ -2,21 +2,21 @@
 
 - [Recommended equipment](https://github.com/mr-canoehead/network_performance_monitor/wiki/Recommended-equipment)
 
-- [Initial Raspberry Pi OS setup](https://github.com/mr-canoehead/network_performance_monitor/wiki/Initial-Raspberry-Pi-OS-setup)
+- [Install the operating system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-the-operating-system)
 
-- [Preparing a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Preparing-a-USB-flash-drive)
+- [Prepare a USB flash drive](https://github.com/mr-canoehead/network_performance_monitor/wiki/Prepare-a-USB-flash-drive)
 
-- [Installing supporting applications and project files](https://github.com/mr-canoehead/network_performance_monitor/wiki/Installing-supporting-applications-and-project-files)
+- [Install project files and required software packages](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-project-files-and-required-software-packages)
 
-- [Identifying network interfaces...](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identifying-network-interfaces-and-gathering-configuration-info)
+- [Identify network interfaces...](https://github.com/mr-canoehead/network_performance_monitor/wiki/Identify-network-interfaces-and-gather-configuration-info)
 
-- [Configuring the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configuring-the-system)
+- [Configure the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Configure-the-system)
 
-- [Commissioning the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commissioning-the-system:-adding-rc.local-entries,-installing-the-bandwidth-monitoring-bridge,-etc.)
+- [Commission the system](https://github.com/mr-canoehead/network_performance_monitor/wiki/Commission-the-system)
 
-- [Scheduling performance tests](https://github.com/mr-canoehead/network_performance_monitor/wiki/Scheduling-network-performance-tests)
+- [Schedule network performance tests](https://github.com/mr-canoehead/network_performance_monitor/wiki/Schedule-network-performance-tests)
 
-- [Generating daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generating-daily-reports)
+- [Generate daily reports](https://github.com/mr-canoehead/network_performance_monitor/wiki/Generate-daily-reports)
 
 <b>Additional Information</b>
 - [Dashboard web page](https://github.com/mr-canoehead/network_performance_monitor/wiki/Dashboard-web-page)
