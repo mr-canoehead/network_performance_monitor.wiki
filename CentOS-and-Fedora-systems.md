@@ -1,0 +1,3 @@
+The Network Performance Monitor can be installed on CentOS and Fedora systems. Installation instructions are included in the Wiki, refer to the page [Install and configure CentOS or Fedora](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-CentOS-or-Fedora).
+
+Note that the system has been tested with CentOS 8 and Fedora 32 using a Minimal install of these operating systems with no additional software packages selected. Other configurations of CentOS 8 and Fedora 32 may work but have not been tested.
