@@ -86,7 +86,7 @@ The script will prompt you to select SSIDs and to enter passphrases for your wir
 
 This configuration file is used by the interface configuration script that runs at boot time.
 
-If at some point you need to reconfigure the network interfaces, for example when moving the system to another network, please refer to the Wiki page [Reconfiguring the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Reconfiguring-the-network-interfaces).
+If at some point you need to reconfigure the network interfaces, for example when moving the system to another network, please refer to the Wiki page [Reconfigure the network interfaces](https://github.com/mr-canoehead/network_performance_monitor/wiki/Reconfigure-the-network-interfaces).
 
 <hr>
 
