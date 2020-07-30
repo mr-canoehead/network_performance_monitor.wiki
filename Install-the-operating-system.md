@@ -1,4 +1,4 @@
-Note: for CentOS 8 installations please refer to the page [Install and configure CentOS](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-CentOS)
+Note: for CentOS or Fedora installations please refer to the page [Install and configure CentOS or Fedora](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-CentOS-or-Fedora)
 
 ## Download and install Raspberry Pi OS
 
