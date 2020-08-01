@@ -1,0 +1,3 @@
+The Network Performance Monitor can be installed on Debian systems. Installation instructions are included in the Wiki, refer to the page [Install and configure Debian](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-Debian).
+
+Note that the system has been tested with Debian 10 using a Minimal install of this operating systems with no additional software packages selected. Other configurations of Debian 10 may work but have not been tested.
