@@ -1,4 +1,4 @@
-Note: for CentOS or Fedora installations please refer to the page [Install and configure CentOS or Fedora](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-CentOS-or-Fedora)
+Note: for CentOS or Fedora installations please refer to the page [Install and configure CentOS or Fedora](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-CentOS-or-Fedora). For Debian installations please refer to [Install and configure Debian](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-Debian)
 
 ## Download and install Raspberry Pi OS
 
