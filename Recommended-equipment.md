@@ -12,7 +12,7 @@ If you wish to monitor the performance of an additional WiFi network, an externa
 ### System server
 The Raspberry Pi 4B is a good platform for this project. If you are using more than two external USB 3 network adapters with the system I recommend using a USB 3 hub connected to one of the high speed USB 3 ports on the RPi 4B.
 
-The system can also be implemented using a conventional PC running CentOS or Fedora. 
+The system can also be implemented using a conventional PC running CentOS, Fedora, or Debian. 
 
 ### Network adapters
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"><i> Note: if you identify USB 3 Ethernet or USB 3 Dual Band WiFi network adapters that work well with this project, please update the project team by submitting an issue with the 'network adapter info' label, and include the make, model number and (if possible) the version number of the adapter. I will add this info to the [Supported network adapters](https://github.com/mr-canoehead/network_performance_monitor/wiki/Supported-network-adapters) page of the Wiki.</i>
@@ -33,6 +33,7 @@ The project has been tested with the following operating systems:
  - Raspberry Pi OS Lite
  - CentOS 8
  - Fedora 32
+ - Debian 10
 
 <hr>
 
