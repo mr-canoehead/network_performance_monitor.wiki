@@ -23,6 +23,27 @@ The application data directory will be used to store the database, log file, and
 sudo mkdir -p /data/netperf
 sudo chown pi:pi /data/netperf
 ```
+### Disable NetworkManager
+To prevent NetworkManager from interfering with the interface configuration process we must disable the NetworkManager service:
+```
+sudo systemctl stop NetworkManager
+sudo systemctl disable NetworkManager
+```
+This prevents the NetworkManager service from starting during the boot process.
+
+### Configure name resolution
+Add a nameserver to `/etc/resolv.conf`. The nameserver address is typically the address of your network router.
+
+`sudo nano /etc/resolv.conf`
+
+Add a line with the following format:
+
+`nameserver <ip_address>`
+
+for example, on my system the setting is:
+
+`nameserver 10.1.2.1`
+
 ### Install `git`
 We'll use `git` to download the project files from the repository:
 
