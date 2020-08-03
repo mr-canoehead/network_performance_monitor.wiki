@@ -30,6 +30,9 @@ Add the following line:
 
 `denyinterfaces wlan0`
 
+Note: if you are using additional wireless interfaces with your system, add them to this line (space separated). I have an additional USB 3 WiFi adapter connected to my system, my configuration line looks like this:
+
+`denyinterfaces wlan0 wlxf48ceb9b7044`
 
 ## Run the Raspberry Pi OS configuration tool
 
