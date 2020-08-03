@@ -15,7 +15,23 @@ https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/
 ## Initial setup
 After inserting the SD card in the Raspberry Pi, apply power and boot to the console. The login name is `pi` and the default password is `raspberry`
 
-Run the Raspberry Pi OS configuration tool:
+## Disable configuration of the wireless interface
+Raspberry Pi OS is configured to manage wireless interfaces. We need to disable the services associated with wireless interface management so that they do not conflict with the Network Performance Monitor interface configuration process.
+
+Run the following command to prevent the `wpa_supplicant` service from starting:
+
+`sudo systemctl mask wpa_supplicant.service`
+
+To prevent the `dhcpcd` service from managing the wireless interface, edit `/etc/dhcpcd.conf`:
+
+`sudo nano /etc/dhcpcd.conf`
+
+Add the following line:
+
+`denyinterfaces wlan0`
+
+
+## Run the Raspberry Pi OS configuration tool
 
 `sudo raspi-config`
 
