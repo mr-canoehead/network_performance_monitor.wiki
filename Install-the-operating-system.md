@@ -38,6 +38,7 @@ Perform the following configuration steps in raspi-config:
 		- I choose en_US.UTF-8 UTF-8
 	I2 Change Timezone
 	I3 Change Keyboard Layout
+	I4 Change WLAN Country
 
 5 Interfacing Options
 	P2 SSH Enable/Disable remote command line access to your Pi using SSH
