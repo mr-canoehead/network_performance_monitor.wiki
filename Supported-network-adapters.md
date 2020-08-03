@@ -38,9 +38,18 @@ These interfaces support the command used to assign an interface to a Network Na
     <td></td>
     <td></td>
   </tr>
+  <tr>
+    <td>D-Link</td>
+    <td>USB 3.0 to 2.4GHz/5GHz wireless</td>
+    <td>DWA-182</td>
+    <td>4.02</td>
+    <td>2</td>
+  </tr>
 </table>
-1) According to Vantec the CB-U320GNA adapter draws a maximum current of 400mA
- 
+
+1. According to Vantec the CB-U320GNA adapter draws a maximum current of 400mA
+2. The DWA-182 is not supported by the Linux kernel and there is currently no official driver for it. To use this adapter you must compile an open source driver. For instructions refer to the page [Build a driver for the D-Link DWA-182 dual band WiFi adapter](https://github.com/mr-canoehead/network_performance_monitor/wiki/Build-a-driver-for-the-D-Link-DWA-182-dual-band-WiFi-adapter).
+
 #### <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"> Avoid the following network adapters:
 <table>
   <tr>
@@ -51,23 +60,15 @@ These interfaces support the command used to assign an interface to a Network Na
     <th>Notes</th>
   </tr>
   <tr>
-    <td>D-Link</td>
-    <td>USB 3.0 to 2.4GHz/5GHz wireless</td>
-    <td>DWA-182</td>
-    <td>4.02</td>
-    <td>1</td>
-  </tr>
-  <tr>
     <td>StarTech</td>
     <td>USB 3.0 to Dual Gigabit Ethernet Adapter with USB Port</td>
     <td>USB32000SPT</td>
     <td></td>
-    <td>2</td>
+    <td>1</td>
   </tr>
 </table>
 
-1) The DWA-182 has no kernel support and no official Linux driver.
-2) When testing the StarTech USB32000SPT I experienced slow transfer speeds (half of expected) and high packet loss, particularly when performing iperf3 tests between the two interfaces on this adapter. When configured as a transparent Ethernet bridge it caused intermittent loss of Internet connectivity.
+1) When testing the StarTech USB32000SPT I experienced slow transfer speeds (half of expected) and high packet loss, particularly when performing iperf3 tests between the two interfaces on this adapter. When configured as a transparent Ethernet bridge it caused intermittent loss of Internet connectivity.
 
 ## Verifying support for Network Namespaces
 For Ethernet interfaces I haven't found a way to determine if they (or rather their Linux drivers) support network namespaces. However, it seems that most Ethernet adapters do support the command used to switch network namespaces. The interface configuration script `/opt/netperf/configure_interfaces.py` that runs at boot time will print an error message if it fails to move the interface to its assigned network namespace.
