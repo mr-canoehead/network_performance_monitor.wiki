@@ -1,6 +1,6 @@
 The following is a list of network adapters that have been tested successfully with this project.
 
-These interfaces support the command used to assign an interface to a Network Namespace.
+These adapters support the command used to assign an interface to a Network Namespace.
 #### Known to work with this project:
 <table>
   <tr>
