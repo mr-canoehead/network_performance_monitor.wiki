@@ -35,7 +35,7 @@ make
 
 `sudo make install`
 
-The driver is now installed and active, and the adapter should show up when you list interfaces:
+The driver is now installed. After a reboot the adapter should show up when you list interfaces:
 
 `ip link show`
 
