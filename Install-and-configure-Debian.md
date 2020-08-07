@@ -25,7 +25,7 @@ sudo chown pi:pi /data/netperf
 ### Install `git`
 We'll use `git` to download the project files from the repository:
 
-`sudo dnf install -y git`
+`sudo apt install -y git`
 
 <hr>
 
