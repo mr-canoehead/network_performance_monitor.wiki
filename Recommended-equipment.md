@@ -10,7 +10,7 @@ The Bandwidth Monitor feature can be enabled by adding two external USB 3 Gigabi
 If you wish to monitor the performance of an additional WiFi network, an external USB 3 dual band WiFi adapter can be added to the system.
 
 ### System server
-The Raspberry Pi 4B is a good platform for this project. If you are using more than two external USB 3 network adapters with the system I recommend using a USB 3 hub connected to one of the high speed USB 3 ports on the RPi 4B.
+The Raspberry Pi 4B is a good platform for this project. If you are using more than two external USB 3 network adapters with the system I recommend using an externally powered USB 3 hub connected to one of the high speed USB 3 ports on the RPi 4B.
 
 The system can also be implemented using a conventional PC running CentOS, Fedora, or Debian. 
 
