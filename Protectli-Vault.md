@@ -56,7 +56,7 @@ The ports on the Vault 4 are physically labeled WAN, LAN, OPT1, and OPT2. It is 
 
 `sudo ethtool --identify enp1s0 30`
 
-On my system the list of interfaces is:
+On my system the list of Ethernet interfaces is:
 
 <table>
   <tr>
