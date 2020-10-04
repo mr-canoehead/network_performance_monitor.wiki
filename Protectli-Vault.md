@@ -1,10 +1,11 @@
-The Protectli Vault 4 firewall micro appliance/mini PC is an excellent platform for the Network Performance Monitor.
+The [Protectli Vault](https://protectli.com/) firewall micro appliance/mini PC is an excellent platform for the Network Performance Monitor.
+Protectli has generously provided a Vault FW4B in support of this project.
 
 <img src="https://user-images.githubusercontent.com/10369989/95004489-a5d46b00-05a0-11eb-8730-d47a785da7a3.png" alt="warning" width="300px">
 <br>
 <br>
 
-I have tested the project with the <b>Vault FW4B</b> which includes 4 gigabit Ethernet adapters and an optional 2.4GHz WiFi module. For monitoring 5GHz networks I connected a D-Link DWA-182 dual band WiFi USB adapter.
+I have tested the project with the Vault FW4B which includes 4 gigabit Ethernet adapters and an optional 2.4GHz WiFi module. For monitoring 5GHz networks I connected a D-Link DWA-182 dual band WiFi USB adapter.
 
 ## Installation notes for the Vault 4
 
@@ -88,3 +89,5 @@ On my system the list of interfaces is:
 ## Complete the installation
 Now that the initial OS configuration is complete, follow the additional steps listed on the page:
 [Install and configure Debian](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-Debian)
+
+and then continue the installation on the page: [Install project files and required software packages](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-project-files-and-required-software-packages)
