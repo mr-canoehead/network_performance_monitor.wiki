@@ -20,6 +20,8 @@
 
 <b>Additional Information</b>
 
+- [Protectli Vault](https://github.com/mr-canoehead/network_performance_monitor/wiki/Protectli-Vault)
+
 - [CentOS and Fedora systems](https://github.com/mr-canoehead/network_performance_monitor/wiki/CentOS-and-Fedora-systems)
 
 - [Debian systems](https://github.com/mr-canoehead/network_performance_monitor/wiki/Debian-systems)
