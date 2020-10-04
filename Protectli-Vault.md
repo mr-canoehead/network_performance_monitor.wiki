@@ -47,7 +47,7 @@ The output should include the following line:
 
 `driver: rt2800usb`
 
-Since my D-Link DWA-182 adapter does not have kernel support I had to build the driver from source. I generally followed the instructions on the page [Build a driver for the D-Link DWA-182 dual band WiFi adapter](https://github.com/mr-canoehead/network_performance_monitor/wiki/Build-a-driver-for-the-D-Link-DWA-182-dual-band-WiFi-adapter).
+Since my D-Link DWA-182 adapter does not have kernel support I had to build the driver from source. I followed the instructions on the page [Build a driver for the D-Link DWA-182 dual band WiFi adapter](https://github.com/mr-canoehead/network_performance_monitor/wiki/Build-a-driver-for-the-D-Link-DWA-182-dual-band-WiFi-adapter).
 
 ## Identify network interfaces
 
@@ -85,5 +85,6 @@ On my system the list of interfaces is:
   </tr>
 </table>
 
+## Complete the installation
 Now that the initial OS configuration is complete, follow the additional steps listed on the page:
 [Install and configure Debian](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-Debian)
