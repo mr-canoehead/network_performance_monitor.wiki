@@ -12,6 +12,16 @@ If you wish to monitor the performance of an additional WiFi network, an externa
 ### System server
 The Raspberry Pi 4B is a good platform for this project. If you are using more than two external USB 3 network adapters with the system I recommend using an externally powered USB 3 hub connected to one of the high speed USB 3 ports on the RPi 4B.
 
+The [Protectli Vault 4](https://protectli.com/vault-4-port/) firewall micro appliance/mini PC is a good alternative to the RPi 4B. Protectli has generously provided a Vault FW4B in support of this project.
+
+<img src="https://user-images.githubusercontent.com/10369989/95004489-a5d46b00-05a0-11eb-8730-d47a785da7a3.png" alt="warning" width="300px">
+<br>
+<br>
+
+The Vault 4 has 4 integrated Ethernet ports and uses an mSATA SSD for storage.
+
+For installation notes on this platform refer to the page [Protectli Vault](https://github.com/mr-canoehead/network_performance_monitor/wiki/Protectli-Vault)
+
 The system can also be implemented using a conventional PC running CentOS, Fedora, or Debian. 
 
 ### Network adapters
