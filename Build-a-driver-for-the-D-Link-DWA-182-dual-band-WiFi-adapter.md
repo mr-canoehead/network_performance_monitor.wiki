@@ -12,6 +12,11 @@ You must compile this driver from source in order to use it with your system. I 
 
 `sudo apt install -y raspberrypi-kernel-headers`
 
+#### Install bc
+The `bc` command is used during the build process, to install it:
+
+`sudo apt install -y bc`
+
 #### Edit the makefile
 
 The target platform needs to be set:
