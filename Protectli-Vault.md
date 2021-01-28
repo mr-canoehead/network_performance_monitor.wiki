@@ -42,7 +42,7 @@ Install the `firmware-misc-nonfree` package
 
 Reboot the Vault. The `rt2800usb` driver should associated with the WiFi adapter. To check this, use the `ethtool` command, e.g.:
 
-`ethtool -i wlx1c4bd67dab02`
+`sudo ethtool -i wlx1c4bd67dab02`
 
 The output should include the following line:
 
