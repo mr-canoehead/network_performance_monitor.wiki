@@ -1,8 +1,8 @@
 ## Identify your network adapters
 
-When many network adapters are connected to the same machine, it quickly becomes confusing as to which physical network adapter corresponds to which interface name listed by the operating system. There are commands that can be used to flash the LED on an adapter in order to identify it, but not all adapters support this feature - none of mine do.
+When many network adapters are connected to the same machine it quickly becomes confusing as to which physical network adapter corresponds to which interface name listed by the operating system. There are commands that can be used to flash the LED on an adapter in order to identify it, but not all adapters support this feature.
 
-To alleviate this problem, I suggest following the procedure described below. While it may seem tedious, it will pay dividends later as you configure the system.
+To alleviate this problem I suggest following the procedure described below. While it may seem tedious, it will pay dividends later as you configure the system.
 
 I physically label my external network adapters with their interface name (e.g. wlxf48ceb9b7044) using a piece of masking tape and a pen. The bandwidth monitoring bridge adapters also get labeled with “ISP LAN” and “Router WAN” respectively, as mixing these up will result in the Upload/Download speeds being reversed on the daily report.
 
@@ -67,7 +67,7 @@ And finally, I plug in the D-Link dual band adapter that I’ll use as the 5 GHz
 
 `wlxf48ceb9b7044`
 
-Now, have a set of static IPv4 addresses for your subnet ready; these will be assigned to the non-bridge interfaces. Make sure that these IP addresses are not already in use, and that they won’t be assigned to other devices by your router via DHCP. Add these to the table, along with aliases (‘friendly names’) for the non-bridge interfaces. The aliases will be used on the daily report, making it easier to interpret.
+Now, have a set of static IPv4 addresses for your subnet ready; these will be assigned to the non-bridge interfaces. Make sure that these IP addresses are not already in use, and that they won’t be assigned to other devices by your router via DHCP. Add these to the table along with aliases (‘friendly names’) for the non-bridge interfaces. The aliases will be used on the daily report, making it easier to interpret.
 
 
 
