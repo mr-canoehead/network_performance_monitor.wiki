@@ -20,6 +20,8 @@
 
 <b>Additional Information</b>
 
+- [Example use case: Troubleshooting an intermittent WiFi performance issue](https://github.com/mr-canoehead/network_performance_monitor/wiki/Example-use-case:-Troubleshooting-an-intermittent-WiFi-performance-issue)
+
 - [Protectli Vault](https://github.com/mr-canoehead/network_performance_monitor/wiki/Protectli-Vault)
 
 - [CentOS and Fedora systems](https://github.com/mr-canoehead/network_performance_monitor/wiki/CentOS-and-Fedora-systems)
