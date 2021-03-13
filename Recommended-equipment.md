@@ -10,7 +10,7 @@ The Bandwidth Monitor feature can be enabled by adding two external USB 3 Gigabi
 If you wish to monitor the performance of an additional WiFi network, an external USB 3 dual band WiFi adapter can be added to the system.
 
 ### System server
-The Raspberry Pi 4B is a good platform for this project. If you are using more than two external USB 3 network adapters with the system I recommend using an externally powered USB 3 hub connected to one of the high speed USB 3 ports on the RPi 4B.
+The Raspberry Pi 4B is a good platform for this project. If you are using USB network adapters with the system I recommend connecting them to the RPi via an externally powered USB 3 hub. Note that most models of the Raspberry Pi can only supply a limited amount of power to attached USB devices (1.2A maximum in total); exceeding this limitation may cause interface instability. Using an externally powered USB 3 hub ensures that this limitation will not affect your implementation.
 
 The [Protectli Vault 4](https://protectli.com/vault-4-port/) firewall micro appliance/mini PC is a good alternative to the RPi 4B. Protectli has generously provided a Vault FW4B in support of this project.
 
