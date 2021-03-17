@@ -1,6 +1,6 @@
 You may need to reconfigure the network interfaces at some point, for example if you are redeploying the Network Performance Monitor on a different network. To reconfigure the interfaces, follow the steps listed below.
 
-<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="4%"><b> Note: If you are using the Bandwidth Monitor feature, while reconfiguring the interfaces
+<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="20px"><b> Note: If you are using the Bandwidth Monitor feature, while reconfiguring the interfaces
 network traffic will not be passed via the Bandwidth Monitor bridge. You should connect your ISP modem directly to your router until the interface reconfiguration is complete.
 
 ### Disable the performance tests
