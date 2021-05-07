@@ -84,6 +84,14 @@ After rebooting, update Raspberry Pi OS:
 sudo apt update
 sudo apt upgrade
 ```
+### Fix 'ping' command permissions
+
+In the latest Raspberry Pi OS release the `ping` command cannot be run by the `pi` user. This prevents the network test script from running properly. To fix this, run the following command:
+
+`sudo chmod u+s /usr/bin/ping`
+
+The `pi` user can now ping hosts without having to use the `sudo` command.
+
 ### Install `git`
 We'll use `git` to download the project files from the repository:
 
