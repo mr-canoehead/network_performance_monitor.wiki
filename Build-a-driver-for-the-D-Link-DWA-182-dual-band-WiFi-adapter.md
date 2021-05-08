@@ -40,7 +40,11 @@ make
 
 `sudo make install`
 
-The driver is now installed. After a reboot the adapter should show up when you list interfaces:
+The driver is now installed. Use the `modprobe` command to load it:
+
+`sudo modprobe 88x2bu`
+
+The adapter should now appear in the list of network links:
 
 `ip link show`
 
