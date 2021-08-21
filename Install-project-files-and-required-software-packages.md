@@ -10,15 +10,17 @@
 
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="2%">&nbsp;<b>Note: Ookla has changed their CLI installation links and procedure, the Ookla Speedtest CLI must be installed manually prior to running the package installation script:</b> https://github.com/mr-canoehead/network_performance_monitor/issues/30
 
-#### on Raspberry Pi OS systems:
 
-Download and extract the Ookla Speedtest CLI binary:
+
+#### Download and extract the Ookla Speedtest CLI binary:
+
+on <b>Raspberry Pi OS</b> systems:
 
 ```
 wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-armhf-linux.tgz
 tar -xvf ookla-speedtest-1.0.0-armhf-linux.tgz
 ```
-#### on Debian/other Linux distributions:
+on <b>Debian / other</b> systems:
 
 ```
 wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-x86_64-linux.tgz
