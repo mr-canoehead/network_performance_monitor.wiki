@@ -2,7 +2,7 @@ Note: for CentOS or Fedora installations please refer to the page [Install and c
 
 ## Download and install Raspberry Pi OS
 
-The project has been tested with <b>Raspberry Pi OS (32-bit) Lite 2021-05-07</b>. Download the official Raspberry Pi OS Lite image:
+The project has been tested with <b>Raspberry Pi OS (32-bit) Lite 2022-01-28</b>. Download the official Raspberry Pi OS Lite image:
 https://www.raspberrypi.org/downloads/raspberry-pi-os/
 
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="2%"><b> Note: do not use the Desktop version of Raspberry Pi OS</b>; it has many 'tweaks' that may make it incompatible with this project. Since this project is intended to be run 'headless', a desktop environment is not needed.
