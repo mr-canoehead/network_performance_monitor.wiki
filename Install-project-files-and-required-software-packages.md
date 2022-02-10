@@ -17,14 +17,15 @@
 on <b>Raspberry Pi OS</b> systems:
 
 ```
-wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-armhf-linux.tgz
-tar -xvf ookla-speedtest-1.0.0-armhf-linux.tgz
+wget https://install.speedtest.net/app/cli/ookla-speedtest-1.1.1-linux-armhf.tgz
+
+tar -xvf ookla-speedtest-1.1.1-linux-armhf.tgz
 ```
 on <b>Debian / other</b> systems:
 
 ```
-wget https://install.speedtest.net/app/cli/ookla-speedtest-1.0.0-x86_64-linux.tgz
-tar -xvf ookla-speedtest-1.0.0-x86_64-linux.tgz
+wget https://install.speedtest.net/app/cli/ookla-speedtest-1.1.1-linux-x86_64.tgz
+tar -xvf ookla-speedtest-1.1.1-linux-x86_64.tgz
 ```
 #### Install Ookla Speedtest CLI binary
 
