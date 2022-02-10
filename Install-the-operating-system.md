@@ -46,7 +46,7 @@ Perform the following configuration steps in raspi-config:
 	S4 Hostname (optional)
 	S5 Boot / Auto Login (Choose B1 Console)
 3 Interface Options
-	P2 SSH (Enable SSH server)
+	I2 SSH (Enable SSH server)
 5 Localisation Options
 	L1 Locale (I choose en_US.UTF-8 UTF-8)
 	L2 Timezone
