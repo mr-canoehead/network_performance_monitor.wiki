@@ -14,14 +14,17 @@
 
 #### Download and extract the Ookla Speedtest CLI binary:
 
-on <b>Raspberry Pi OS</b> systems:
-
+on <b>Raspberry Pi OS (64 bit)</b> systems:
+```
+wget https://install.speedtest.net/app/cli/ookla-speedtest-1.1.1-linux-aarch64.tgz
+tar -xvf ookla-speedtest-1.1.1-linux-aarch64.tgz
+```
+on <b>Raspberry Pi OS (32 bit)</b> systems:
 ```
 wget https://install.speedtest.net/app/cli/ookla-speedtest-1.1.1-linux-armhf.tgz
 tar -xvf ookla-speedtest-1.1.1-linux-armhf.tgz
 ```
 on <b>Debian / other</b> systems:
-
 ```
 wget https://install.speedtest.net/app/cli/ookla-speedtest-1.1.1-linux-x86_64.tgz
 tar -xvf ookla-speedtest-1.1.1-linux-x86_64.tgz
