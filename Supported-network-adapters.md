@@ -11,6 +11,13 @@ These adapters support the command used to assign an interface to a Network Name
     <th>Notes</th>
   </tr>
   <tr>
+    <td>Panda Wireless</td>
+    <td>USB 2.0 to 2.4GHz/5GHz wireless</td>
+    <td>PAU09 N600</td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
     <td>TP-Link</td>
     <td>USB 3.0 to Gigabit Ethernet</td>
     <td>UE300(UN)</td>
@@ -29,7 +36,7 @@ These adapters support the command used to assign an interface to a Network Name
     <td>USB 3.0 to Dual Gigabit Ethernet</td>
     <td>CB-U320GNA</td>
     <td></td>
-    <td>1</td>
+    <td>2</td>
   </tr>
   <tr>
     <td>Anker</td>
@@ -43,12 +50,15 @@ These adapters support the command used to assign an interface to a Network Name
     <td>USB 3.0 to 2.4GHz/5GHz wireless</td>
     <td>DWA-182</td>
     <td>4.02</td>
-    <td>2</td>
+    <td>3</td>
   </tr>
 </table>
 
-1. According to Vantec the CB-U320GNA adapter draws a maximum current of 400mA
-2. The DWA-182 is not supported by the Linux kernel and there is currently no official driver for it. To use this adapter you must compile an open source driver. For instructions refer to the page [Build a driver for the D-Link DWA-182 dual band WiFi adapter](https://github.com/mr-canoehead/network_performance_monitor/wiki/Build-a-driver-for-the-D-Link-DWA-182-dual-band-WiFi-adapter).
+1. Panda Wireless has generously provided a [PAU09 N600 adapter](http://www.pandawireless.com/pandaN600ant.htm) for testing with this project.
+* The PAU09 N600 is supported by the Linux kernel in most recent distros.
+* I have tested this adapter with Rasbperry Pi OS Lite 64 bit and Debian 11 amd64.
+2. According to Vantec the CB-U320GNA adapter draws a maximum current of 400mA
+3. The DWA-182 is not supported by the Linux kernel and there is currently no official driver for it. To use this adapter you must compile an open source driver. For instructions refer to the page [Build a driver for the D-Link DWA-182 dual band WiFi adapter](https://github.com/mr-canoehead/network_performance_monitor/wiki/Build-a-driver-for-the-D-Link-DWA-182-dual-band-WiFi-adapter).
 
 #### <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="3%"> Avoid the following network adapters:
 <table>
