@@ -9,10 +9,6 @@ After the initial installation, update the operating system:
 sudo dnf check-update
 sudo dnf update -y
 ```
-### Clone the project repository
-
-`git clone https://github.com/mr-canoehead/network_performance_monitor.git`
-
 ### Add the 'pi' user
 For compatibility reasons we need to add the `pi` user which doesn't exist on CentOS / Fedora installations:
 ```
@@ -52,6 +48,10 @@ for example, on my system the setting is:
 We'll use `git` to download the project files from the repository:
 
 `sudo dnf install -y git`
+
+### Clone the project repository
+
+`git clone https://github.com/mr-canoehead/network_performance_monitor.git`
 
 <hr>
 
