@@ -1,7 +1,3 @@
-### Clone the project repository
-
-`git clone https://github.com/mr-canoehead/network_performance_monitor.git`
-
 ### Install the project files
 
 `sudo cp -R network_performance_monitor/netperf /opt/netperf`
