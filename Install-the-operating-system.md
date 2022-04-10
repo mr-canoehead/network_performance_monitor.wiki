@@ -18,25 +18,6 @@ You will be prompted to enter a user name and password; enter the user name 'pi'
 
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="2%"> <b>Note: as of the 'bullseye' release of Raspberry Pi OS there is no longer a default user 'pi'. I will work to decouple the project from that username in the near future, however for the time being you must create the 'pi' user during initial setup.</b>
 
-## Disable configuration of the wireless interface
-Raspberry Pi OS is configured to manage wireless interfaces. We need to disable the services associated with wireless interface management so that they do not conflict with the Network Performance Monitor interface configuration process.
-
-Run the following command to prevent the `wpa_supplicant` service from starting:
-
-`sudo systemctl mask wpa_supplicant.service`
-
-To prevent the `dhcpcd` service from managing the wireless interface, edit `/etc/dhcpcd.conf`:
-
-`sudo nano /etc/dhcpcd.conf`
-
-Add the following line:
-
-`denyinterfaces wlan0`
-
-Note: if you are using additional wireless interfaces with your system, add them to this line (space separated). I have an additional USB 3 WiFi adapter connected to my system, my configuration line looks like this:
-
-`denyinterfaces wlan0 wlxf48ceb9b7044`
-
 ## Run the Raspberry Pi OS configuration tool
 
 `sudo raspi-config`
@@ -68,16 +49,57 @@ Select 'Finish' to complete the configuration process, and reboot the Pi
 <br>
 <br>
 
+### Install `git`
+We'll use `git` to download the project files from the repository:
+
+`sudo apt install -y git`
+
+### Clone the project repository
+
+`git clone https://github.com/mr-canoehead/network_performance_monitor.git`
+
+### Rename the integrated network interfaces
+
+The integrated network interfaces on Raspberry Pi devices (typically named 'eth0' and 'wlan0') do not get assigned predictable names even though the 'Predictable Network Interface Names' setting is enabled. This may result in the names of those interfaces changing across reboots (e.g. instead of 'wlan0', the wireless network interface may be named 'wlan1'). To force a rename of these interfaces using predictable names, run the following script:
+
+```
+sudo ./network_performance_monitor/netperf/tools/predictable_net_names.sh
+```
+The script creates udev rules which rename the integrated network interfaces using predictable names.
+
+### Reboot the Raspberry Pi
+
+```
+sudo reboot
+```
+
+
 After rebooting, update Raspberry Pi OS:
 ```
 sudo apt update
 sudo apt upgrade
 ```
 
-### Install `git`
-We'll use `git` to download the project files from the repository:
+## Disable configuration of the wireless interface
+Raspberry Pi OS is configured to manage wireless interfaces. We need to disable the services associated with wireless interface management so that they do not conflict with the Network Performance Monitor interface configuration process.
 
-`sudo apt install -y git`
+Run the following command to prevent the `wpa_supplicant` service from starting:
+
+`sudo systemctl mask wpa_supplicant.service`
+
+To prevent the `dhcpcd` service from managing the wireless interface, edit `/etc/dhcpcd.conf`:
+
+`sudo nano /etc/dhcpcd.conf`
+
+Add the following line:
+
+`denyinterfaces wlan0`
+
+Note: if you are using additional wireless interfaces with your system, add them to this line (space separated). I have an additional USB 3 WiFi adapter connected to my system, my configuration line looks like this:
+
+`denyinterfaces wlan0 wlxf48ceb9b7044`
+
+
 
 <hr>
 
