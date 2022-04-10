@@ -2,7 +2,7 @@ Note: for CentOS or Fedora installations please refer to the page [Install and c
 
 ## Download and install Raspberry Pi OS
 
-The project has been tested with <b>Raspberry Pi OS (64 bit) Lite 2022-01-28</b>. Download the official Raspberry Pi OS Lite image:
+The project has been tested with <b>Raspberry Pi OS (64 bit) Lite 2022-04-04</b>. Download the official Raspberry Pi OS Lite image:
 https://www.raspberrypi.org/downloads/raspberry-pi-os/
 
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="2%"><b> Note: do not use the Desktop version of Raspberry Pi OS</b>; it has many 'tweaks' that may make it incompatible with this project. Since this project is intended to be run 'headless', a desktop environment is not needed.
@@ -13,7 +13,10 @@ Write the Raspberry Pi OS image to the SD card using your preferred tool. I reco
 https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/
 
 ## Initial setup
-After inserting the SD card in the Raspberry Pi, apply power and boot to the console. The login name is `pi` and the default password is `raspberry`
+After inserting the SD card in the Raspberry Pi, apply power and boot to the console.
+You will be prompted to enter a user name and password; enter the user name 'pi' and choose an appropriate password.
+
+<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="2%"> <b>Note: as of the 'bullseye' release of Raspberry Pi OS there is no longer a default user 'pi'. I will work to decouple the project from that username in the near future, however for the time being you must create the 'pi' user during initial setup.</b>
 
 ## Disable configuration of the wireless interface
 Raspberry Pi OS is configured to manage wireless interfaces. We need to disable the services associated with wireless interface management so that they do not conflict with the Network Performance Monitor interface configuration process.
