@@ -1,3 +1,7 @@
+<p align="center"><img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="20%"></p>
+
+# A message from the author: The Wiki is currently being updated to reflect recent changes to the installation procedure. Please defer new installations until the edits are complete; I will remove this message after successful testing of the revised installation procedure. (07 May 2022)
+
 ### Introduction
 The Network Performance Monitor is a highly configurable system. A basic configuration is a Raspberry Pi 4B with no additional external network adapters. This provides a system with the following capabilities:
 - Internet speed tests
