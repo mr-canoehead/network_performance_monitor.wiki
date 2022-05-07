@@ -1,4 +1,4 @@
-The report generation script is intended to be scheduled via a `systemd` timer task that runs once per day. The timer was installed and started in the previous step. Reports are generated for the previous day's performance data and output to  a PDF in the following directory:
+The report generation script is intended to be scheduled via a `systemd` timer that runs once per day. The timer was installed and started in the previous step. Reports are generated for the previous day's performance data and output to  a PDF in the following directory:
 
 `/mnt/usb_storage/netperf/<client_id>/reports`
 
