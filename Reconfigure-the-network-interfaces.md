@@ -4,12 +4,11 @@ You may need to reconfigure the network interfaces at some point, for example if
 network traffic will not be passed via the Bandwidth Monitor bridge. You should connect your ISP modem directly to your router until the interface reconfiguration is complete.
 <hr>
 
-### Disable the performance tests
-Logged in as the `pi` user, edit the crontab:
+### Disable the performance tests and other scheduled tasks
 
-`crontab -e`
+To disable the scheduled tasks use the command:
 
-Comment out the various scheduled tasks; this will prevent network tests from being performed until the interfaces are reconfigured.
+`sudo /opt/netperf/tools/netperf_tasks.sh stop`
 
 ### Disable the interface configuration service
 The interfaces are configured by a script run by the `netperf-interfaces` service. Disabling the service will prevent the script from running at boot time. Use the following command to disable the service:
@@ -35,9 +34,12 @@ During the next reboot the interfaces will be configured using the new configura
 
 Reboot the RPi again; the interfaces will be configured using the new information provided via `setup_interfaces.sh`
 
-### Enable the scheduled tests
-Logged in as the `pi` user, edit the crontab:
+### Enable the scheduled tasks
 
-`crontab -e`
+To install and enable the scheduled tasks use the commands:
 
-Un-comment the various scheduled tasks; this will make them active in the crontab. The schedules will take effect as soon as you save the file, there is no need to reboot after this step.
+```
+sudo /opt/netperf/tools/netperf_tasks.sh install
+sudo /opt/netperf/tools/netperf_tasks.sh start
+```
+The scheduled tasks will start running according to their timer schedules.
