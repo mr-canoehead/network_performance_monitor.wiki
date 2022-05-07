@@ -43,10 +43,6 @@ Create the directory for database and report storage:
 
 `sudo mkdir -p /mnt/usb_storage/netperf`
 
-Change ownership of the directory to the 'pi' user; this will allow the database and reporting processes to write to the directory (these processes are run by the 'pi' user):
-
-`sudo chown pi:pi /mnt/usb_storage/netperf`
-
 <hr>
 
 [<b>Proceed to the next step: Install project files and required software packages</b>](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-project-files-and-required-software-packages)
