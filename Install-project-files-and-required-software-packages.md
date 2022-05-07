@@ -29,13 +29,6 @@ tar -xvf ookla-speedtest-1.1.1-linux-x86_64.tgz
 
 `sudo cp speedtest /usr/bin`
 
-#### Accept the Ookla license agreement
-
-Run the speedtest client in order to accept the Ookla license agreement (it will prompt you to type in 'yes'). This only needs to be done once the first time the CLI is run:
-
-`su -c /usr/bin/speedtest pi`
-
-
 now proceed with the package installer:
 
 `sudo network_performance_monitor/install_packages.sh`
