@@ -24,9 +24,9 @@ where `<server_ip>` is the ip address of the network interface configured in the
 ### Configure the network interfaces
 The setup script will now step you through the interface selection and setup process. Use the information from your interface info table to populate the various input boxes when prompted.
 
-The interface setup script will create network namespaces IDs with the name `ns_<interface_name>` for each non-bridge interface, so for example the network interface `wlan0` will be assigned to the network namespace `ns_wlan0`. Interfaces that don't support network namespaces will be left in the root network namespace; the interface setup script will inform you of this. In my case, the external USB 3 Dual band adapter named `wlxf48ceb9b7044` does not, so it is left in the root network namespace.
+The interface setup script will create network namespaces IDs with the name `ns_<interface_name>` for each non-bridge interface, so for example the network interface `wlan0` will be assigned to the network namespace `ns_wlan0`. Interfaces that don't support network namespaces will be left in the root network namespace; the interface setup script will inform you of this.
 
-Add these names to the table. I add the name 'root' for interfaces that are left in the root network namespace. Note: the bandwidth monitoring interfaces will not have IP addresses or aliases, and they are always assigned to the `bwmonitor` network namespace.
+Add these names to the table. Note: the bandwidth monitoring interfaces will not have IP addresses or aliases, and they are always assigned to the `bwmonitor` network namespace.
 
 Here is my completed table after this step:
 <table>
@@ -39,20 +39,20 @@ Here is my completed table after this step:
     <th>Network Namespace</th>
   </tr>
   <tr>
-    <td>enxb827eb16f253</td>
+    <td>enxdca6328d7171</td>
     <td>Integrated Ethernet</td>
     <td>Test execution interface</td>
     <td>10.1.2.100</td>
     <td>if_lan</td>
-    <td>ns_enxb827eb16f253</td>
+    <td>ns_enxdca6328d7171</td>
   </tr>
   <tr>
-    <td>wlan0</td>
+    <td>wlxdca6328d7172</td>
     <td>Integrated wireless</td>
     <td>2.4 GHz wireless testing target</td>
     <td>10.1.2.101</td>
     <td>if_2.4GHz</td>
-    <td>ns_wlan0</td>
+    <td>ns_wlxdca6328d7172</td>
   </tr>
   <tr>
     <td>wlxf48ceb9b7044</td>
@@ -60,7 +60,7 @@ Here is my completed table after this step:
     <td>5GHz wireless target</td>
     <td>10.1.2.102</td>
     <td>if_5GHz</td>
-    <td>root</td>
+    <td>ns_wlxf48ceb9b7044</td>
   </tr>
   <tr>
     <td>enxd03745448f0c</td>
