@@ -22,7 +22,7 @@ I start with only the integrated adapters that are built into the Raspberry Pi; 
 
 This lists the two built-in adapters (plus the loopback adapter `lo` which we'll ignore throughout this procedure):
 ```
-enxb827eb16f253
+enxdca6328d7171
 wlxdca6328d7172
 ```
 The first is the integrated Ethernet adapter, the second is the integrated wireless network adapter. I’ll be using the integrated Ethernet adapter as the test execution interface, and the integrated wireless adapter as the 2.4 GHz wireless network testing target. I'll add them to my table:
@@ -37,7 +37,7 @@ The first is the integrated Ethernet adapter, the second is the integrated wirel
     <th>Network Namespace</th>
   </tr>
   <tr>
-    <td>enxb827eb16f253</td>
+    <td>enxdca6328d7171</td>
     <td>Integrated Ethernet</td>
     <td>Test execution interface</td>
     <td></td>
@@ -82,7 +82,7 @@ Here is my table at the end of this procedure:
     <th>Network Namespace</th>
   </tr>
   <tr>
-    <td>enxb827eb16f253</td>
+    <td>enxdca6328d7171</td>
     <td>Integrated Ethernet</td>
     <td>Test execution interface</td>
     <td>10.1.2.100</td>
