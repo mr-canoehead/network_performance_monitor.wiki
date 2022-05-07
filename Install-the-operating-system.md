@@ -17,10 +17,7 @@ Write the Raspberry Pi OS image to the SD card using your preferred tool. I reco
 https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/
 
 ## Initial setup
-After inserting the SD card in the Raspberry Pi, apply power and boot to the console.
-You will be prompted to enter a user name and password; enter the user name 'pi' and choose an appropriate password.
-
-<img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="2%"> <b>Note: as of the 'bullseye' release of Raspberry Pi OS there is no longer a default user 'pi'. I will work to decouple the project from that username in the near future, however for the time being you must create the 'pi' user during initial setup.</b>
+After inserting the SD card in the Raspberry Pi, apply power. During the first boot you will be prompted to create a new user account. All subsequent installation steps will be done using the new user account.
 
 ## Run the Raspberry Pi OS configuration tool
 
@@ -30,7 +27,6 @@ Perform the following configuration steps in raspi-config:
 
 ```
 1 System Options
-	S3 Password (Change password for the 'pi' user)
 	S4 Hostname (optional)
 	S5 Boot / Auto Login (Choose B1 Console)
 3 Interface Options
@@ -39,7 +35,6 @@ Perform the following configuration steps in raspi-config:
 	L1 Locale (I choose en_US.UTF-8 UTF-8)
 	L2 Timezone
 	L3 Keyboard
-	L4 WLAN Country
 6 Advanced Options
 	A1 Expand Filesystem
 	A4 Network Interface Names (Enable Predictable Network Interface Names)
@@ -48,8 +43,7 @@ Select 'Finish' to complete the configuration process, and reboot the Pi
 ```
 
 <img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="2%">
-<b>Note: you <i>must</i> enable Predictable Network Interface Names</b>. If you don't, the network interface names may change depending on the order in which they are detected during boot, and their names may change when they are moved to non-root network namespaces. This will cause the Network Performance Monitor system to fail. Enabling Predictable Interface Names ensures that the interface names remain consistent across reboots and across network namespaces.
-
+<b>Note: you <i>must</i> enable Predictable Network Interface Names</b>. If you don't, the network interface names may change depending on the order in which they are detected during boot, and their names may change when they are moved to non-default network namespaces. This will cause the Network Performance Monitor system to fail. Enabling Predictable Interface Names ensures that the interface names remain consistent across reboots and across network namespaces.
 <br>
 <br>
 
@@ -76,9 +70,16 @@ The script creates udev rules which rename the integrated network interfaces usi
 ```
 sudo reboot
 ```
+After rebooting, verify that the integrated network interfaces are now assigned predictable names:
+
+```
+ip link show
+```
+Instead of `eth0` and `wlan0`, you should now see interface names similar to `enxdca6328d7171` (integrated Ethernet interface) and `wlxdca6328d7172` (integrated wireless interface).
 
 
-After rebooting, update Raspberry Pi OS:
+### Update Raspberry Pi OS:
+
 ```
 sudo apt update
 sudo apt upgrade
@@ -95,13 +96,15 @@ To prevent the `dhcpcd` service from managing the wireless interface, edit `/etc
 
 `sudo nano /etc/dhcpcd.conf`
 
-Add the following line:
+Add a line to prevent `dhcpcd` from configuring the integrated wireless interface, e.g.:
 
-`denyinterfaces wlan0`
+`denyinterfaces wlxdca6328d7172`
 
-Note: if you are using additional wireless interfaces with your system, add them to this line (space separated). I have an additional USB 3 WiFi adapter connected to my system, my configuration line looks like this:
+Note: be sure to use the correct wireless interface name on your system, as shown using the `ip link show` command.
 
-`denyinterfaces wlan0 wlxf48ceb9b7044`
+If you are using additional wireless interfaces with your system, add them to this line (space separated). I have an additional USB 3 WiFi adapter connected to my system, my configuration line looks like this:
+
+`denyinterfaces wlxdca6328d7172 wlxf48ceb9b7044`
 
 
 
