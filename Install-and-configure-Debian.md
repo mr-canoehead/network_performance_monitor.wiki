@@ -1,6 +1,6 @@
 
-### Install Debian 10
-This project has been tested with Debian 10. When installing this operating system choose a Minimal install with no additional options selected; this is the configuration that was used for developing and testing Debian compatibility. Other configurations of Debian may work but they have not been verified.
+### Install Debian 11
+This project has been tested with Debian 11. When installing this operating system choose a Minimal install with no additional options selected; this is the configuration that was used for developing and testing Debian compatibility. Other configurations of Debian may work but they have not been verified.
 
 ### Update the OS
 After the initial installation, update the operating system:
