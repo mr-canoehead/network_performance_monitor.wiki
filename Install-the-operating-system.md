@@ -1,7 +1,3 @@
-<p align="center"><img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="20%"></p>
-
-# A message from the author: The Wiki is currently being updated to reflect recent changes to the installation procedure. Please defer new installations until the edits are complete; I will remove this message after successful testing of the revised installation procedure. (07 May 2022)
-
 Note: for CentOS or Fedora installations please refer to the page [Install and configure CentOS or Fedora](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-CentOS-or-Fedora). For Debian installations please refer to [Install and configure Debian](https://github.com/mr-canoehead/network_performance_monitor/wiki/Install-and-configure-Debian)
 
 ## Download and install Raspberry Pi OS
