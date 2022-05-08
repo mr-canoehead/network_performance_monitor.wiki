@@ -40,10 +40,10 @@ I am currently testing a [Western Digital SN550 250GB NVMe SSD](https://www.west
 
 ## Operating system
 The project has been tested with the following operating systems:
- - Raspberry Pi OS Lite
+ - Raspberry Pi OS Lite 64-bit
  - CentOS 8
  - Fedora 32
- - Debian 10
+ - Debian 11
 
 <hr>
 
