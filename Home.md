@@ -1,7 +1,3 @@
-<p align="center"><img src="https://gist.githubusercontent.com/mr-canoehead/09fe6f467f0d080862afd8802045e302/raw/43be712d4fef3918db22225f64500251ba387ab3/warn.png" width="20%"></p>
-
-# A message from the author: The Wiki is currently being updated to reflect recent changes to the installation procedure. Please defer new installations until the edits are complete; I will remove this message after successful testing of the revised installation procedure. (07 May 2022)
-
 ## Welcome to the Network Performance Monitor Wiki
 
 This project is intended for use by people who have at least a basic knowledge of Linux and networking. Familiarity with these subjects will increase the likelihood that you will be able to implement and use the system successfully. Please follow the installation guide carefully, as missing a critical step may cause the system to not function properly.
