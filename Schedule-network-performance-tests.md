@@ -42,6 +42,10 @@ The default timers run their corresponding tasks per the following schedule:
 
 Allow the system to run for a couple of hours to collect some data before generating your first report. To verify that the tests are being executed, you can periodically run the `/opt/netperf/tools/db_rowcounts.sh` tool to view the number of rows in the various tables. The row counts should increase according to the job schedule you created.
 
+### Modifying task schedules
+
+You may wish to adjust the default task schedules, this can be done by modifying the `.timer` file for the associated task. Refer to the page [Modifying task schedules](https://github.com/mr-canoehead/network_performance_monitor/wiki/Modifying-task-schedules) for further information.
+
 You can view network performance graphs using the [Dashboard web page](https://github.com/mr-canoehead/network_performance_monitor/wiki/Dashboard-web-page), the graphs on the web page update automatically whenever network tests are performed.
 
 <hr>
