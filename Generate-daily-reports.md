@@ -18,15 +18,15 @@ The report generation script can also be run manually to either generate a repor
 
 To run the report manually, supply the desired date as an argument:
 
-`/opt/netperf/netperf_report.py <YYYY-MM-DD>`
+`sudo runuser -l netperf -c '/opt/netperf/netperf_report.py <YYYY-MM-DD>'`
 
 e.g.:
 
-`/opt/netperf/netperf_report.py 2020-04-06`
+`sudo runuser -l netperf -c '/opt/netperf/netperf_report.py 2020-04-06'`
 
 To run a report for the current date, you can use the command line parameter `today` e.g.:
 
-`/opt/netperf/netperf_report.py today`
+`sudo runuser -l netperf -c '/opt/netperf/netperf_report.py today'`
 
 The reports can be viewed via the Reports tab on the dashboard web page.
 
