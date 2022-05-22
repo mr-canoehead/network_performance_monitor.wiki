@@ -9,7 +9,7 @@ I have tested the project with the Vault FW4B which includes 4 gigabit Ethernet 
 
 ## Installation notes for the Vault 4
 
-Install Debian 10 "buster" choosing a minimal install with SSH server enabled.
+Install Debian 11 "bullseye" choosing a minimal install with SSH server enabled.
 
 Install the `sudo` command (must be done as `root`):
 
