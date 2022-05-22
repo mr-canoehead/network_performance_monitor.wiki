@@ -30,7 +30,7 @@ To add the `non-free` repository, create a new `apt` source config file:
 
 Add the following line:
 
-`deb http://http.debian.net/debian/ buster main contrib non-free`
+`deb http://http.debian.net/debian/ bullseye main contrib non-free`
 
 Download the new package info:
 
