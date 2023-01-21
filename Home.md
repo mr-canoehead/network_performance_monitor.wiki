@@ -3,7 +3,7 @@
 This project is intended for use by people who have at least a basic knowledge of Linux and networking. Familiarity with these subjects will increase the likelihood that you will be able to implement and use the system successfully. Please follow the installation guide carefully, as missing a critical step may cause the system to not function properly.
 
 ## Submitting issues
-Please keep in mind that the issue tracking system is not a support forum; it is intended for notifying the project team of reproducible issues with the setup and operation of the system, or of issues with documentation.
+Please keep in mind that the issue tracking system is not a support forum; it is intended for notifying the project maintainer of reproducible issues with the setup and operation of the system, or of issues with documentation.
 
 If you have a USB 3 network adapter that works well with this project (supports Network Namespaces), please submit an issue using the <b>Network Adapter Info</b> template and include the make, model, and (if possible) revision number of the adapter. I will add this info to the [Supported network adapters](https://github.com/mr-canoehead/network_performance_monitor/wiki/Supported-network-adapters) page in the Wiki.
 
